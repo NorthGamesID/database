@@ -1,0 +1,7 @@
+-- © 2026 @ NorthGames
+-- All Rights Reserved.
+-- Original Owner: @ NorthGames
+
+addappid(896520)
+addappid(896521,0,"23580a79ae776368657156552c94bb33ebd7f4d90b9a2d4f39bfd7099b3b417e")
+setManifestid(896521,"8125789500606063532")
