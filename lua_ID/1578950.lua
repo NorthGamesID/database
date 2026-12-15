@@ -1,0 +1,8 @@
+-- © 2026 @ NorthGames
+-- All Rights Reserved.
+-- Original Owner: @ NorthGames
+
+addappid(1578950)
+addappid(1578951탐정 )
+addappid(1578951,0,"27ac9dcda38ed06181a1a4434506211eadc9ee0a4a4e3f9c83bc3612cbce7765")
+setManifestid(1578951,"9032267911054389711")
