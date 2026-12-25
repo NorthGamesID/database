@@ -13,7 +13,12 @@
   "badges": [],
   "frame": null,
   "banner": null,
-  "steam": null,
+  "steam": {
+    "steam_id": "76561198591250399",
+    "persona": "Steam",
+    "avatar_url": "",
+    "steam_level": 0
+  },
   "now_playing": null,
   "privacy": {
     "profile": "everyone",
@@ -30,7 +35,7 @@
     "achievements": "everyone",
     "invisible": false
   },
-  "updated": 1798208449,
+  "updated": 1798208580,
   "display_name": "",
   "display_name_at": 0,
   "avatar": {
