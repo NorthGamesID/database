@@ -1,0 +1,6176 @@
+{
+  "kind": "shop",
+  "key_id": "702754b14d744a8d",
+  "issued": 1798209581,
+  "payload": {
+    "discounts": [],
+    "items": [
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_ring_still",
+        "kind": "frame",
+        "min_level": 5,
+        "name": "Bingkai Cincin Tenang",
+        "name_en": "Calm Ring Frame",
+        "price": 4300,
+        "rarity": "epic",
+        "style": {
+          "anim": "still",
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "shape": "ring"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_ring_spin",
+        "kind": "frame",
+        "min_level": 6,
+        "name": "Bingkai Cincin Berputar",
+        "name_en": "Spinning Ring Frame",
+        "price": 6300,
+        "rarity": "epic",
+        "style": {
+          "anim": "spin",
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "shape": "ring"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_ring_pulse",
+        "kind": "frame",
+        "min_level": 3,
+        "name": "Bingkai Cincin Berdenyut",
+        "name_en": "Pulsing Ring Frame",
+        "price": 650,
+        "rarity": "rare",
+        "style": {
+          "anim": "pulse",
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "shape": "ring"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_neon",
+        "kind": "frame",
+        "min_level": 1,
+        "name": "Bingkai Neon Hijau",
+        "name_en": "Neon Green Frame",
+        "price": 300,
+        "rarity": "common",
+        "style": {
+          "anim": "glow",
+          "c1": "#2BFF1A",
+          "c2": "#8CFF40",
+          "shape": "ring"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_cosmic",
+        "kind": "frame",
+        "min_level": 1,
+        "name": "Bingkai Ungu Kosmik",
+        "name_en": "Cosmic Purple Frame",
+        "price": 300,
+        "rarity": "common",
+        "style": {
+          "anim": "shimmer",
+          "c1": "#7B1E8F",
+          "c2": "#C06BFF",
+          "shape": "ring"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_ring_orbit",
+        "kind": "frame",
+        "min_level": 10,
+        "name": "Bingkai Cincin Orbit",
+        "name_en": "Orbiting Ring Frame",
+        "price": 3300,
+        "rarity": "epic",
+        "style": {
+          "anim": "orbit",
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "shape": "ring"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_ring_rainbow",
+        "kind": "frame",
+        "min_level": 1,
+        "name": "Bingkai Cincin Pelangi",
+        "name_en": "Rainbow Ring Frame",
+        "price": 310,
+        "rarity": "common",
+        "style": {
+          "anim": "rainbow",
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "shape": "ring"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_ring_flicker",
+        "kind": "frame",
+        "min_level": 1,
+        "name": "Bingkai Cincin Berkedip",
+        "name_en": "Flickering Ring Frame",
+        "price": 460,
+        "rarity": "common",
+        "style": {
+          "anim": "flicker",
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "shape": "ring"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_double_still",
+        "kind": "frame",
+        "min_level": 4,
+        "name": "Bingkai Ganda Tenang",
+        "name_en": "Calm Double Frame",
+        "price": 950,
+        "rarity": "rare",
+        "style": {
+          "anim": "still",
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "shape": "double"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_double_spin",
+        "kind": "frame",
+        "min_level": 1,
+        "name": "Bingkai Ganda Berputar",
+        "name_en": "Spinning Double Frame",
+        "price": 350,
+        "rarity": "common",
+        "style": {
+          "anim": "spin",
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "shape": "double"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_double_pulse",
+        "kind": "frame",
+        "min_level": 1,
+        "name": "Bingkai Ganda Berdenyut",
+        "name_en": "Pulsing Double Frame",
+        "price": 500,
+        "rarity": "common",
+        "style": {
+          "anim": "pulse",
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "shape": "double"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_gold",
+        "kind": "frame",
+        "min_level": 5,
+        "name": "Bingkai Emas",
+        "name_en": "Golden Frame",
+        "price": 900,
+        "rarity": "rare",
+        "style": {
+          "anim": "glow",
+          "c1": "#F5C542",
+          "c2": "#FFE08A",
+          "shape": "double"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_double_shimmer",
+        "kind": "frame",
+        "min_level": 1,
+        "name": "Bingkai Ganda Berkilau",
+        "name_en": "Shimmering Double Frame",
+        "price": 390,
+        "rarity": "common",
+        "style": {
+          "anim": "shimmer",
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "shape": "double"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_double_orbit",
+        "kind": "frame",
+        "min_level": 7,
+        "name": "Bingkai Ganda Orbit",
+        "name_en": "Orbiting Double Frame",
+        "price": 2900,
+        "rarity": "epic",
+        "style": {
+          "anim": "orbit",
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "shape": "double"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_double_rainbow",
+        "kind": "frame",
+        "min_level": 5,
+        "name": "Bingkai Ganda Pelangi",
+        "name_en": "Rainbow Double Frame",
+        "price": 1200,
+        "rarity": "rare",
+        "style": {
+          "anim": "rainbow",
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "shape": "double"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_double_flicker",
+        "kind": "frame",
+        "min_level": 1,
+        "name": "Bingkai Ganda Berkedip",
+        "name_en": "Flickering Double Frame",
+        "price": 430,
+        "rarity": "common",
+        "style": {
+          "anim": "flicker",
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "shape": "double"
+        }
+      },
+      {
+        "desc": "Kosmetik Mitos. Orisinal NorthGames.",
+        "desc_en": "Mythic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_dashed_still",
+        "kind": "frame",
+        "min_level": 46,
+        "name": "Bingkai Putus Tenang",
+        "name_en": "Calm Dashed Frame",
+        "price": 60000,
+        "rarity": "mythic",
+        "style": {
+          "anim": "still",
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "shape": "dashed"
+        }
+      },
+      {
+        "desc": "Kosmetik Legendaris. Orisinal NorthGames.",
+        "desc_en": "Legendary cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_dashed_spin",
+        "kind": "frame",
+        "min_level": 16,
+        "name": "Bingkai Putus Berputar",
+        "name_en": "Spinning Dashed Frame",
+        "price": 21000,
+        "rarity": "legendary",
+        "style": {
+          "anim": "spin",
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "shape": "dashed"
+        }
+      },
+      {
+        "desc": "Kosmetik Dewa. Orisinal NorthGames.",
+        "desc_en": "Divine cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_dashed_pulse",
+        "kind": "frame",
+        "min_level": 68,
+        "name": "Bingkai Putus Berdenyut",
+        "name_en": "Pulsing Dashed Frame",
+        "price": 940000,
+        "rarity": "divine",
+        "style": {
+          "anim": "pulse",
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "shape": "dashed"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_dashed_glow",
+        "kind": "frame",
+        "min_level": 5,
+        "name": "Bingkai Putus Berpendar",
+        "name_en": "Glowing Dashed Frame",
+        "price": 1000,
+        "rarity": "rare",
+        "style": {
+          "anim": "glow",
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "shape": "dashed"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_dashed_shimmer",
+        "kind": "frame",
+        "min_level": 1,
+        "name": "Bingkai Putus Berkilau",
+        "name_en": "Shimmering Dashed Frame",
+        "price": 1500,
+        "rarity": "rare",
+        "style": {
+          "anim": "shimmer",
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "shape": "dashed"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_dashed_orbit",
+        "kind": "frame",
+        "min_level": 1,
+        "name": "Bingkai Putus Orbit",
+        "name_en": "Orbiting Dashed Frame",
+        "price": 100,
+        "rarity": "common",
+        "style": {
+          "anim": "orbit",
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "shape": "dashed"
+        }
+      },
+      {
+        "desc": "Kosmetik Legendaris. Orisinal NorthGames.",
+        "desc_en": "Legendary cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_dashed_rainbow",
+        "kind": "frame",
+        "min_level": 21,
+        "name": "Bingkai Putus Pelangi",
+        "name_en": "Rainbow Dashed Frame",
+        "price": 17500,
+        "rarity": "legendary",
+        "style": {
+          "anim": "rainbow",
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "shape": "dashed"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_dashed_flicker",
+        "kind": "frame",
+        "min_level": 6,
+        "name": "Bingkai Putus Berkedip",
+        "name_en": "Flickering Dashed Frame",
+        "price": 6600,
+        "rarity": "epic",
+        "style": {
+          "anim": "flicker",
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "shape": "dashed"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_hex_still",
+        "kind": "frame",
+        "min_level": 1,
+        "name": "Bingkai Heksa Tenang",
+        "name_en": "Calm Hex Frame",
+        "price": 140,
+        "rarity": "common",
+        "style": {
+          "anim": "still",
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "shape": "hex"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_hex_spin",
+        "kind": "frame",
+        "min_level": 1,
+        "name": "Bingkai Heksa Berputar",
+        "name_en": "Spinning Hex Frame",
+        "price": 290,
+        "rarity": "common",
+        "style": {
+          "anim": "spin",
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "shape": "hex"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_hex_pulse",
+        "kind": "frame",
+        "min_level": 1,
+        "name": "Bingkai Heksa Berdenyut",
+        "name_en": "Pulsing Hex Frame",
+        "price": 440,
+        "rarity": "common",
+        "style": {
+          "anim": "pulse",
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "shape": "hex"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_hex_glow",
+        "kind": "frame",
+        "min_level": 1,
+        "name": "Bingkai Heksa Berpendar",
+        "name_en": "Glowing Hex Frame",
+        "price": 180,
+        "rarity": "common",
+        "style": {
+          "anim": "glow",
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "shape": "hex"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_hex_shimmer",
+        "kind": "frame",
+        "min_level": 11,
+        "name": "Bingkai Heksa Berkilau",
+        "name_en": "Shimmering Hex Frame",
+        "price": 5700,
+        "rarity": "epic",
+        "style": {
+          "anim": "shimmer",
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "shape": "hex"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_hex_orbit",
+        "kind": "frame",
+        "min_level": 1,
+        "name": "Bingkai Heksa Orbit",
+        "name_en": "Orbiting Hex Frame",
+        "price": 480,
+        "rarity": "common",
+        "style": {
+          "anim": "orbit",
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "shape": "hex"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_hex_rainbow",
+        "kind": "frame",
+        "min_level": 1,
+        "name": "Bingkai Heksa Pelangi",
+        "name_en": "Rainbow Hex Frame",
+        "price": 220,
+        "rarity": "common",
+        "style": {
+          "anim": "rainbow",
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "shape": "hex"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_hex_flicker",
+        "kind": "frame",
+        "min_level": 2,
+        "name": "Bingkai Heksa Berkedip",
+        "name_en": "Flickering Hex Frame",
+        "price": 1550,
+        "rarity": "rare",
+        "style": {
+          "anim": "flicker",
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "shape": "hex"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_square_still",
+        "kind": "frame",
+        "min_level": 3,
+        "name": "Bingkai Kotak Tenang",
+        "name_en": "Calm Square Frame",
+        "price": 650,
+        "rarity": "rare",
+        "style": {
+          "anim": "still",
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "shape": "square"
+        }
+      },
+      {
+        "desc": "Kosmetik Legendaris. Orisinal NorthGames.",
+        "desc_en": "Legendary cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_square_spin",
+        "kind": "frame",
+        "min_level": 16,
+        "name": "Bingkai Kotak Berputar",
+        "name_en": "Spinning Square Frame",
+        "price": 18000,
+        "rarity": "legendary",
+        "style": {
+          "anim": "spin",
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "shape": "square"
+        }
+      },
+      {
+        "desc": "Kosmetik Mitos. Orisinal NorthGames.",
+        "desc_en": "Mythic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_square_pulse",
+        "kind": "frame",
+        "min_level": 43,
+        "name": "Bingkai Kotak Berdenyut",
+        "name_en": "Pulsing Square Frame",
+        "price": 126000,
+        "rarity": "mythic",
+        "style": {
+          "anim": "pulse",
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "shape": "square"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_square_glow",
+        "kind": "frame",
+        "min_level": 1,
+        "name": "Bingkai Kotak Berpendar",
+        "name_en": "Glowing Square Frame",
+        "price": 800,
+        "rarity": "rare",
+        "style": {
+          "anim": "glow",
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "shape": "square"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_square_shimmer",
+        "kind": "frame",
+        "min_level": 2,
+        "name": "Bingkai Kotak Berkilau",
+        "name_en": "Shimmering Square Frame",
+        "price": 1300,
+        "rarity": "rare",
+        "style": {
+          "anim": "shimmer",
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "shape": "square"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_square_orbit",
+        "kind": "frame",
+        "min_level": 3,
+        "name": "Bingkai Kotak Orbit",
+        "name_en": "Orbiting Square Frame",
+        "price": 1800,
+        "rarity": "rare",
+        "style": {
+          "anim": "orbit",
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "shape": "square"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_square_rainbow",
+        "kind": "frame",
+        "min_level": 10,
+        "name": "Bingkai Kotak Pelangi",
+        "name_en": "Rainbow Square Frame",
+        "price": 3800,
+        "rarity": "epic",
+        "style": {
+          "anim": "rainbow",
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "shape": "square"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_square_flicker",
+        "kind": "frame",
+        "min_level": 11,
+        "name": "Bingkai Kotak Berkedip",
+        "name_en": "Flickering Square Frame",
+        "price": 5900,
+        "rarity": "epic",
+        "style": {
+          "anim": "flicker",
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "shape": "square"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_star_still",
+        "kind": "frame",
+        "min_level": 1,
+        "name": "Bingkai Bintang Tenang",
+        "name_en": "Calm Star Frame",
+        "price": 490,
+        "rarity": "common",
+        "style": {
+          "anim": "still",
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "shape": "star"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_star_spin",
+        "kind": "frame",
+        "min_level": 1,
+        "name": "Bingkai Bintang Berputar",
+        "name_en": "Spinning Star Frame",
+        "price": 240,
+        "rarity": "common",
+        "style": {
+          "anim": "spin",
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "shape": "star"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_star_pulse",
+        "kind": "frame",
+        "min_level": 1,
+        "name": "Bingkai Bintang Berdenyut",
+        "name_en": "Pulsing Star Frame",
+        "price": 380,
+        "rarity": "common",
+        "style": {
+          "anim": "pulse",
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "shape": "star"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_star_glow",
+        "kind": "frame",
+        "min_level": 1,
+        "name": "Bingkai Bintang Berpendar",
+        "name_en": "Glowing Star Frame",
+        "price": 130,
+        "rarity": "common",
+        "style": {
+          "anim": "glow",
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "shape": "star"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_star_shimmer",
+        "kind": "frame",
+        "min_level": 1,
+        "name": "Bingkai Bintang Berkilau",
+        "name_en": "Shimmering Star Frame",
+        "price": 280,
+        "rarity": "common",
+        "style": {
+          "anim": "shimmer",
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "shape": "star"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_star_orbit",
+        "kind": "frame",
+        "min_level": 1,
+        "name": "Bingkai Bintang Orbit",
+        "name_en": "Orbiting Star Frame",
+        "price": 420,
+        "rarity": "common",
+        "style": {
+          "anim": "orbit",
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "shape": "star"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_star_rainbow",
+        "kind": "frame",
+        "min_level": 1,
+        "name": "Bingkai Bintang Pelangi",
+        "name_en": "Rainbow Star Frame",
+        "price": 170,
+        "rarity": "common",
+        "style": {
+          "anim": "rainbow",
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "shape": "star"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_star_flicker",
+        "kind": "frame",
+        "min_level": 8,
+        "name": "Bingkai Bintang Berkedip",
+        "name_en": "Flickering Star Frame",
+        "price": 5500,
+        "rarity": "epic",
+        "style": {
+          "anim": "flicker",
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "shape": "star"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_gear_still",
+        "kind": "frame",
+        "min_level": 4,
+        "name": "Bingkai Gerigi Tenang",
+        "name_en": "Calm Gear Frame",
+        "price": 1850,
+        "rarity": "rare",
+        "style": {
+          "anim": "still",
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "shape": "gear"
+        }
+      },
+      {
+        "desc": "Kosmetik Legendaris. Orisinal NorthGames.",
+        "desc_en": "Legendary cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_gear_spin",
+        "kind": "frame",
+        "min_level": 16,
+        "name": "Bingkai Gerigi Berputar",
+        "name_en": "Spinning Gear Frame",
+        "price": 15500,
+        "rarity": "legendary",
+        "style": {
+          "anim": "spin",
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "shape": "gear"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_gear_pulse",
+        "kind": "frame",
+        "min_level": 11,
+        "name": "Bingkai Gerigi Berdenyut",
+        "name_en": "Pulsing Gear Frame",
+        "price": 6000,
+        "rarity": "epic",
+        "style": {
+          "anim": "pulse",
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "shape": "gear"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_gear_glow",
+        "kind": "frame",
+        "min_level": 12,
+        "name": "Bingkai Gerigi Berpendar",
+        "name_en": "Glowing Gear Frame",
+        "price": 2500,
+        "rarity": "epic",
+        "style": {
+          "anim": "glow",
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "shape": "gear"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_gear_shimmer",
+        "kind": "frame",
+        "min_level": 3,
+        "name": "Bingkai Gerigi Berkilau",
+        "name_en": "Shimmering Gear Frame",
+        "price": 1100,
+        "rarity": "rare",
+        "style": {
+          "anim": "shimmer",
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "shape": "gear"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_gear_orbit",
+        "kind": "frame",
+        "min_level": 4,
+        "name": "Bingkai Gerigi Orbit",
+        "name_en": "Orbiting Gear Frame",
+        "price": 1650,
+        "rarity": "rare",
+        "style": {
+          "anim": "orbit",
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "shape": "gear"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_gear_rainbow",
+        "kind": "frame",
+        "min_level": 5,
+        "name": "Bingkai Gerigi Pelangi",
+        "name_en": "Rainbow Gear Frame",
+        "price": 750,
+        "rarity": "rare",
+        "style": {
+          "anim": "rainbow",
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "shape": "gear"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_gear_flicker",
+        "kind": "frame",
+        "min_level": 5,
+        "name": "Bingkai Gerigi Berkedip",
+        "name_en": "Flickering Gear Frame",
+        "price": 5100,
+        "rarity": "epic",
+        "style": {
+          "anim": "flicker",
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "shape": "gear"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_leaf_still",
+        "kind": "frame",
+        "min_level": 1,
+        "name": "Bingkai Daun Tenang",
+        "name_en": "Calm Leaf Frame",
+        "price": 440,
+        "rarity": "common",
+        "style": {
+          "anim": "still",
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "shape": "leaf"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_leaf_spin",
+        "kind": "frame",
+        "min_level": 1,
+        "name": "Bingkai Daun Berputar",
+        "name_en": "Spinning Leaf Frame",
+        "price": 180,
+        "rarity": "common",
+        "style": {
+          "anim": "spin",
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "shape": "leaf"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_leaf_pulse",
+        "kind": "frame",
+        "min_level": 4,
+        "name": "Bingkai Daun Berdenyut",
+        "name_en": "Pulsing Leaf Frame",
+        "price": 1400,
+        "rarity": "rare",
+        "style": {
+          "anim": "pulse",
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "shape": "leaf"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_leaf_glow",
+        "kind": "frame",
+        "min_level": 1,
+        "name": "Bingkai Daun Berpendar",
+        "name_en": "Glowing Leaf Frame",
+        "price": 480,
+        "rarity": "common",
+        "style": {
+          "anim": "glow",
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "shape": "leaf"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_leaf_shimmer",
+        "kind": "frame",
+        "min_level": 1,
+        "name": "Bingkai Daun Berkilau",
+        "name_en": "Shimmering Leaf Frame",
+        "price": 220,
+        "rarity": "common",
+        "style": {
+          "anim": "shimmer",
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "shape": "leaf"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_leaf_orbit",
+        "kind": "frame",
+        "min_level": 1,
+        "name": "Bingkai Daun Orbit",
+        "name_en": "Orbiting Leaf Frame",
+        "price": 370,
+        "rarity": "common",
+        "style": {
+          "anim": "orbit",
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "shape": "leaf"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_leaf_rainbow",
+        "kind": "frame",
+        "min_level": 1,
+        "name": "Bingkai Daun Pelangi",
+        "name_en": "Rainbow Leaf Frame",
+        "price": 110,
+        "rarity": "common",
+        "style": {
+          "anim": "rainbow",
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "shape": "leaf"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_leaf_flicker",
+        "kind": "frame",
+        "min_level": 13,
+        "name": "Bingkai Daun Berkedip",
+        "name_en": "Flickering Leaf Frame",
+        "price": 4700,
+        "rarity": "epic",
+        "style": {
+          "anim": "flicker",
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "shape": "leaf"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_crown_still",
+        "kind": "frame",
+        "min_level": 5,
+        "name": "Bingkai Mahkota Tenang",
+        "name_en": "Calm Crown Frame",
+        "price": 1650,
+        "rarity": "rare",
+        "style": {
+          "anim": "still",
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "shape": "crown"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_crown_spin",
+        "kind": "frame",
+        "min_level": 1,
+        "name": "Bingkai Mahkota Berputar",
+        "name_en": "Spinning Crown Frame",
+        "price": 150,
+        "rarity": "common",
+        "style": {
+          "anim": "spin",
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "shape": "crown"
+        }
+      },
+      {
+        "desc": "Kosmetik Mitos. Orisinal NorthGames.",
+        "desc_en": "Mythic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_crown_pulse",
+        "kind": "frame",
+        "min_level": 33,
+        "name": "Bingkai Mahkota Berdenyut",
+        "name_en": "Pulsing Crown Frame",
+        "price": 96000,
+        "rarity": "mythic",
+        "style": {
+          "anim": "pulse",
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "shape": "crown"
+        }
+      },
+      {
+        "desc": "Kosmetik Legendaris. Orisinal NorthGames.",
+        "desc_en": "Legendary cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_crown_glow",
+        "kind": "frame",
+        "min_level": 18,
+        "name": "Bingkai Mahkota Berpendar",
+        "name_en": "Glowing Crown Frame",
+        "price": 27500,
+        "rarity": "legendary",
+        "style": {
+          "anim": "glow",
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "shape": "crown"
+        }
+      },
+      {
+        "desc": "Kosmetik Dewa. Orisinal NorthGames.",
+        "desc_en": "Divine cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_crown_shimmer",
+        "kind": "frame",
+        "min_level": 56,
+        "name": "Bingkai Mahkota Berkilau",
+        "name_en": "Shimmering Crown Frame",
+        "price": 390000,
+        "rarity": "divine",
+        "style": {
+          "anim": "shimmer",
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "shape": "crown"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_crown_orbit",
+        "kind": "frame",
+        "min_level": 5,
+        "name": "Bingkai Mahkota Orbit",
+        "name_en": "Orbiting Crown Frame",
+        "price": 1450,
+        "rarity": "rare",
+        "style": {
+          "anim": "orbit",
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "shape": "crown"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_crown_rainbow",
+        "kind": "frame",
+        "min_level": 1,
+        "name": "Bingkai Mahkota Pelangi",
+        "name_en": "Rainbow Crown Frame",
+        "price": 1950,
+        "rarity": "rare",
+        "style": {
+          "anim": "rainbow",
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "shape": "crown"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_crown_flicker",
+        "kind": "frame",
+        "min_level": 1,
+        "name": "Bingkai Mahkota Berkedip",
+        "name_en": "Flickering Crown Frame",
+        "price": 230,
+        "rarity": "common",
+        "style": {
+          "anim": "flicker",
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "shape": "crown"
+        }
+      },
+      {
+        "desc": "Kosmetik Legendaris. Orisinal NorthGames.",
+        "desc_en": "Legendary cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "frame_pixel_still",
+        "kind": "frame",
+        "min_level": 23,
+        "name": "Bingkai Piksel Tenang",
+        "name_en": "Calm Pixel Frame",
+        "price": 24000,
+        "rarity": "legendary",
+        "style": {
+          "anim": "still",
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "shape": "pixel"
+        }
+      },
+      {
+        "desc": "Kosmetik Hadiah. Orisinal NorthGames.",
+        "desc_en": "Reward cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": false,
+        "id": "frame_tier_bronze",
+        "kind": "frame",
+        "min_level": 1,
+        "name": "Bingkai Tier Perunggu",
+        "name_en": "Bronze Tier Frame",
+        "price": 0,
+        "rarity": null,
+        "style": {
+          "anim": "still",
+          "c1": "#CD7F32",
+          "c2": "#5A3210",
+          "shape": "tier",
+          "tier": "bronze"
+        }
+      },
+      {
+        "desc": "Kosmetik Hadiah. Orisinal NorthGames.",
+        "desc_en": "Reward cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": false,
+        "id": "frame_tier_silver",
+        "kind": "frame",
+        "min_level": 1,
+        "name": "Bingkai Tier Perak",
+        "name_en": "Silver Tier Frame",
+        "price": 0,
+        "rarity": null,
+        "style": {
+          "anim": "glow",
+          "c1": "#C9D3DD",
+          "c2": "#4A5560",
+          "shape": "tier",
+          "tier": "silver"
+        }
+      },
+      {
+        "desc": "Kosmetik Hadiah. Orisinal NorthGames.",
+        "desc_en": "Reward cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": false,
+        "id": "frame_tier_gold",
+        "kind": "frame",
+        "min_level": 1,
+        "name": "Bingkai Tier Emas",
+        "name_en": "Gold Tier Frame",
+        "price": 0,
+        "rarity": null,
+        "style": {
+          "anim": "shimmer",
+          "c1": "#F5C542",
+          "c2": "#6A4A05",
+          "shape": "tier",
+          "tier": "gold"
+        }
+      },
+      {
+        "desc": "Kosmetik Hadiah. Orisinal NorthGames.",
+        "desc_en": "Reward cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": false,
+        "id": "frame_tier_platinum",
+        "kind": "frame",
+        "min_level": 1,
+        "name": "Bingkai Tier Platinum",
+        "name_en": "Platinum Tier Frame",
+        "price": 0,
+        "rarity": null,
+        "style": {
+          "anim": "pulse",
+          "c1": "#9FF3E8",
+          "c2": "#1F5A55",
+          "shape": "tier",
+          "tier": "platinum"
+        }
+      },
+      {
+        "desc": "Kosmetik Hadiah. Orisinal NorthGames.",
+        "desc_en": "Reward cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": false,
+        "id": "frame_tier_diamond",
+        "kind": "frame",
+        "min_level": 1,
+        "name": "Bingkai Tier Berlian",
+        "name_en": "Diamond Tier Frame",
+        "price": 0,
+        "rarity": null,
+        "style": {
+          "anim": "orbit",
+          "c1": "#7AD7FF",
+          "c2": "#14406A",
+          "shape": "tier",
+          "tier": "diamond"
+        }
+      },
+      {
+        "desc": "Kosmetik Hadiah. Orisinal NorthGames.",
+        "desc_en": "Reward cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": false,
+        "id": "frame_tier_master",
+        "kind": "frame",
+        "min_level": 1,
+        "name": "Bingkai Tier Master",
+        "name_en": "Master Tier Frame",
+        "price": 0,
+        "rarity": null,
+        "style": {
+          "anim": "spin",
+          "c1": "#C06BFF",
+          "c2": "#3A0A5A",
+          "shape": "tier",
+          "tier": "master"
+        }
+      },
+      {
+        "desc": "Kosmetik Hadiah. Orisinal NorthGames.",
+        "desc_en": "Reward cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": false,
+        "id": "frame_tier_legend",
+        "kind": "frame",
+        "min_level": 1,
+        "name": "Bingkai Tier Legenda",
+        "name_en": "Legend Tier Frame",
+        "price": 0,
+        "rarity": null,
+        "style": {
+          "anim": "rainbow",
+          "c1": "#2BFF1A",
+          "c2": "#FF4D8D",
+          "shape": "tier",
+          "tier": "legend"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_paw",
+        "kind": "badge",
+        "min_level": 1,
+        "name": "Lencana Cakar",
+        "name_en": "Paw Badge",
+        "price": 150,
+        "rarity": "common",
+        "style": {
+          "anim": "still",
+          "c1": "#2BFF1A",
+          "c2": "#0B3A05",
+          "form": "circle",
+          "glyph": "paw"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_star",
+        "kind": "badge",
+        "min_level": 1,
+        "name": "Lencana Bintang",
+        "name_en": "Star Badge",
+        "price": 250,
+        "rarity": "common",
+        "style": {
+          "anim": "pulse",
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "form": "circle",
+          "glyph": "star"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_crown",
+        "kind": "badge",
+        "min_level": 10,
+        "name": "Lencana Mahkota",
+        "name_en": "Crown Badge",
+        "price": 1000,
+        "rarity": "rare",
+        "style": {
+          "anim": "glow",
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "form": "circle",
+          "glyph": "crown"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_bolt_circle",
+        "kind": "badge",
+        "min_level": 8,
+        "name": "Lencana Petir Bulat",
+        "name_en": "Round Bolt Badge",
+        "price": 6000,
+        "rarity": "epic",
+        "style": {
+          "anim": "glow",
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "form": "circle",
+          "glyph": "bolt"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_heart_circle",
+        "kind": "badge",
+        "min_level": 1,
+        "name": "Lencana Hati Bulat",
+        "name_en": "Round Heart Badge",
+        "price": 100,
+        "rarity": "common",
+        "style": {
+          "anim": "bounce",
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "form": "circle",
+          "glyph": "heart"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_flame_circle",
+        "kind": "badge",
+        "min_level": 1,
+        "name": "Lencana Api Bulat",
+        "name_en": "Round Flame Badge",
+        "price": 250,
+        "rarity": "common",
+        "style": {
+          "anim": "still",
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "form": "circle",
+          "glyph": "flame"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_gem_circle",
+        "kind": "badge",
+        "min_level": 1,
+        "name": "Lencana Permata Bulat",
+        "name_en": "Round Gem Badge",
+        "price": 400,
+        "rarity": "common",
+        "style": {
+          "anim": "pulse",
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "form": "circle",
+          "glyph": "gem"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_moon_circle",
+        "kind": "badge",
+        "min_level": 1,
+        "name": "Lencana Bulan Bulat",
+        "name_en": "Round Moon Badge",
+        "price": 140,
+        "rarity": "common",
+        "style": {
+          "anim": "spin",
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "form": "circle",
+          "glyph": "moon"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_sun_circle",
+        "kind": "badge",
+        "min_level": 1,
+        "name": "Lencana Matahari Bulat",
+        "name_en": "Round Sun Badge",
+        "price": 290,
+        "rarity": "common",
+        "style": {
+          "anim": "glow",
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "form": "circle",
+          "glyph": "sun"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_leaf_circle",
+        "kind": "badge",
+        "min_level": 1,
+        "name": "Lencana Daun Bulat",
+        "name_en": "Round Leaf Badge",
+        "price": 440,
+        "rarity": "common",
+        "style": {
+          "anim": "bounce",
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "form": "circle",
+          "glyph": "leaf"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_skull_circle",
+        "kind": "badge",
+        "min_level": 1,
+        "name": "Lencana Tengkorak Bulat",
+        "name_en": "Round Skull Badge",
+        "price": 180,
+        "rarity": "common",
+        "style": {
+          "anim": "still",
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "form": "circle",
+          "glyph": "skull"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_shield_circle",
+        "kind": "badge",
+        "min_level": 5,
+        "name": "Lencana Perisai Bulat",
+        "name_en": "Round Shield Badge",
+        "price": 5600,
+        "rarity": "epic",
+        "style": {
+          "anim": "pulse",
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "form": "circle",
+          "glyph": "shield"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_sword_circle",
+        "kind": "badge",
+        "min_level": 3,
+        "name": "Lencana Pedang Bulat",
+        "name_en": "Round Sword Badge",
+        "price": 1900,
+        "rarity": "rare",
+        "style": {
+          "anim": "spin",
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "form": "circle",
+          "glyph": "sword"
+        }
+      },
+      {
+        "desc": "Kosmetik Legendaris. Orisinal NorthGames.",
+        "desc_en": "Legendary cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_pad_circle",
+        "kind": "badge",
+        "min_level": 28,
+        "name": "Lencana Stik Bulat",
+        "name_en": "Round Gamepad Badge",
+        "price": 16000,
+        "rarity": "legendary",
+        "style": {
+          "anim": "glow",
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "form": "circle",
+          "glyph": "pad"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_rocket_circle",
+        "kind": "badge",
+        "min_level": 8,
+        "name": "Lencana Roket Bulat",
+        "name_en": "Round Rocket Badge",
+        "price": 6200,
+        "rarity": "epic",
+        "style": {
+          "anim": "bounce",
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "form": "circle",
+          "glyph": "rocket"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_planet_circle",
+        "kind": "badge",
+        "min_level": 9,
+        "name": "Lencana Planet Bulat",
+        "name_en": "Round Planet Badge",
+        "price": 2700,
+        "rarity": "epic",
+        "style": {
+          "anim": "still",
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "form": "circle",
+          "glyph": "planet"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_music_circle",
+        "kind": "badge",
+        "min_level": 2,
+        "name": "Lencana Nada Bulat",
+        "name_en": "Round Music Badge",
+        "price": 1150,
+        "rarity": "rare",
+        "style": {
+          "anim": "pulse",
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "form": "circle",
+          "glyph": "music"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_trophy_circle",
+        "kind": "badge",
+        "min_level": 3,
+        "name": "Lencana Piala Bulat",
+        "name_en": "Round Trophy Badge",
+        "price": 1650,
+        "rarity": "rare",
+        "style": {
+          "anim": "spin",
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "form": "circle",
+          "glyph": "trophy"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_eye_circle",
+        "kind": "badge",
+        "min_level": 4,
+        "name": "Lencana Mata Bulat",
+        "name_en": "Round Eye Badge",
+        "price": 750,
+        "rarity": "rare",
+        "style": {
+          "anim": "glow",
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "form": "circle",
+          "glyph": "eye"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_wave_circle",
+        "kind": "badge",
+        "min_level": 13,
+        "name": "Lencana Ombak Bulat",
+        "name_en": "Round Wave Badge",
+        "price": 5300,
+        "rarity": "epic",
+        "style": {
+          "anim": "bounce",
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "form": "circle",
+          "glyph": "wave"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_paw_hex",
+        "kind": "badge",
+        "min_level": 1,
+        "name": "Lencana Cakar Heksa",
+        "name_en": "Hex Paw Badge",
+        "price": 450,
+        "rarity": "common",
+        "style": {
+          "anim": "pulse",
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "form": "hex",
+          "glyph": "paw"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_star_hex",
+        "kind": "badge",
+        "min_level": 1,
+        "name": "Lencana Bintang Heksa",
+        "name_en": "Hex Star Badge",
+        "price": 190,
+        "rarity": "common",
+        "style": {
+          "anim": "spin",
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "form": "hex",
+          "glyph": "star"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_crown_hex",
+        "kind": "badge",
+        "min_level": 3,
+        "name": "Lencana Mahkota Heksa",
+        "name_en": "Hex Crown Badge",
+        "price": 1450,
+        "rarity": "rare",
+        "style": {
+          "anim": "glow",
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "form": "hex",
+          "glyph": "crown"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_bolt_hex",
+        "kind": "badge",
+        "min_level": 1,
+        "name": "Lencana Petir Heksa",
+        "name_en": "Hex Bolt Badge",
+        "price": 490,
+        "rarity": "common",
+        "style": {
+          "anim": "bounce",
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "form": "hex",
+          "glyph": "bolt"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_heart_hex",
+        "kind": "badge",
+        "min_level": 1,
+        "name": "Lencana Hati Heksa",
+        "name_en": "Hex Heart Badge",
+        "price": 230,
+        "rarity": "common",
+        "style": {
+          "anim": "still",
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "form": "hex",
+          "glyph": "heart"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_flame_hex",
+        "kind": "badge",
+        "min_level": 1,
+        "name": "Lencana Api Heksa",
+        "name_en": "Hex Flame Badge",
+        "price": 380,
+        "rarity": "common",
+        "style": {
+          "anim": "pulse",
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "form": "hex",
+          "glyph": "flame"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_gem_hex",
+        "kind": "badge",
+        "min_level": 1,
+        "name": "Lencana Permata Heksa",
+        "name_en": "Hex Gem Badge",
+        "price": 120,
+        "rarity": "common",
+        "style": {
+          "anim": "spin",
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "form": "hex",
+          "glyph": "gem"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_moon_hex",
+        "kind": "badge",
+        "min_level": 10,
+        "name": "Lencana Bulan Heksa",
+        "name_en": "Hex Moon Badge",
+        "price": 4900,
+        "rarity": "epic",
+        "style": {
+          "anim": "glow",
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "form": "hex",
+          "glyph": "moon"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_sun_hex",
+        "kind": "badge",
+        "min_level": 4,
+        "name": "Lencana Matahari Heksa",
+        "name_en": "Hex Sun Badge",
+        "price": 1700,
+        "rarity": "rare",
+        "style": {
+          "anim": "bounce",
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "form": "hex",
+          "glyph": "sun"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_leaf_hex",
+        "kind": "badge",
+        "min_level": 1,
+        "name": "Lencana Daun Heksa",
+        "name_en": "Hex Leaf Badge",
+        "price": 160,
+        "rarity": "common",
+        "style": {
+          "anim": "still",
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "form": "hex",
+          "glyph": "leaf"
+        }
+      },
+      {
+        "desc": "Kosmetik Mitos. Orisinal NorthGames.",
+        "desc_en": "Mythic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_skull_hex",
+        "kind": "badge",
+        "min_level": 39,
+        "name": "Lencana Tengkorak Heksa",
+        "name_en": "Hex Skull Badge",
+        "price": 99000,
+        "rarity": "mythic",
+        "style": {
+          "anim": "pulse",
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "form": "hex",
+          "glyph": "skull"
+        }
+      },
+      {
+        "desc": "Kosmetik Legendaris. Orisinal NorthGames.",
+        "desc_en": "Legendary cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_shield_hex",
+        "kind": "badge",
+        "min_level": 30,
+        "name": "Lencana Perisai Heksa",
+        "name_en": "Hex Shield Badge",
+        "price": 28000,
+        "rarity": "legendary",
+        "style": {
+          "anim": "spin",
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "form": "hex",
+          "glyph": "shield"
+        }
+      },
+      {
+        "desc": "Kosmetik Dewa. Orisinal NorthGames.",
+        "desc_en": "Divine cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_sword_hex",
+        "kind": "badge",
+        "min_level": 51,
+        "name": "Lencana Pedang Heksa",
+        "name_en": "Hex Sword Badge",
+        "price": 410000,
+        "rarity": "divine",
+        "style": {
+          "anim": "glow",
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "form": "hex",
+          "glyph": "sword"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_pad_hex",
+        "kind": "badge",
+        "min_level": 4,
+        "name": "Lencana Stik Heksa",
+        "name_en": "Hex Gamepad Badge",
+        "price": 1450,
+        "rarity": "rare",
+        "style": {
+          "anim": "bounce",
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "form": "hex",
+          "glyph": "pad"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_rocket_hex",
+        "kind": "badge",
+        "min_level": 5,
+        "name": "Lencana Roket Heksa",
+        "name_en": "Hex Rocket Badge",
+        "price": 600,
+        "rarity": "rare",
+        "style": {
+          "anim": "still",
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "form": "hex",
+          "glyph": "rocket"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_planet_hex",
+        "kind": "badge",
+        "min_level": 1,
+        "name": "Lencana Planet Heksa",
+        "name_en": "Hex Planet Badge",
+        "price": 240,
+        "rarity": "common",
+        "style": {
+          "anim": "pulse",
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "form": "hex",
+          "glyph": "planet"
+        }
+      },
+      {
+        "desc": "Kosmetik Legendaris. Orisinal NorthGames.",
+        "desc_en": "Legendary cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_music_hex",
+        "kind": "badge",
+        "min_level": 19,
+        "name": "Lencana Nada Heksa",
+        "name_en": "Hex Music Badge",
+        "price": 24500,
+        "rarity": "legendary",
+        "style": {
+          "anim": "spin",
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "form": "hex",
+          "glyph": "music"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_trophy_hex",
+        "kind": "badge",
+        "min_level": 9,
+        "name": "Lencana Piala Heksa",
+        "name_en": "Hex Trophy Badge",
+        "price": 3000,
+        "rarity": "epic",
+        "style": {
+          "anim": "glow",
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "form": "hex",
+          "glyph": "trophy"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_eye_hex",
+        "kind": "badge",
+        "min_level": 1,
+        "name": "Lencana Mata Heksa",
+        "name_en": "Hex Eye Badge",
+        "price": 280,
+        "rarity": "common",
+        "style": {
+          "anim": "bounce",
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "form": "hex",
+          "glyph": "eye"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_wave_hex",
+        "kind": "badge",
+        "min_level": 1,
+        "name": "Lencana Ombak Heksa",
+        "name_en": "Hex Wave Badge",
+        "price": 430,
+        "rarity": "common",
+        "style": {
+          "anim": "still",
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "form": "hex",
+          "glyph": "wave"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_paw_shield",
+        "kind": "badge",
+        "min_level": 1,
+        "name": "Lencana Cakar Lambang",
+        "name_en": "Crest Paw Badge",
+        "price": 180,
+        "rarity": "common",
+        "style": {
+          "anim": "spin",
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "form": "shield",
+          "glyph": "paw"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_star_shield",
+        "kind": "badge",
+        "min_level": 1,
+        "name": "Lencana Bintang Lambang",
+        "name_en": "Crest Star Badge",
+        "price": 320,
+        "rarity": "common",
+        "style": {
+          "anim": "glow",
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "form": "shield",
+          "glyph": "star"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_crown_shield",
+        "kind": "badge",
+        "min_level": 14,
+        "name": "Lencana Mahkota Lambang",
+        "name_en": "Crest Crown Badge",
+        "price": 7600,
+        "rarity": "epic",
+        "style": {
+          "anim": "bounce",
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "form": "shield",
+          "glyph": "crown"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_bolt_shield",
+        "kind": "badge",
+        "min_level": 1,
+        "name": "Lencana Petir Lambang",
+        "name_en": "Crest Bolt Badge",
+        "price": 220,
+        "rarity": "common",
+        "style": {
+          "anim": "still",
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "form": "shield",
+          "glyph": "bolt"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_heart_shield",
+        "kind": "badge",
+        "min_level": 1,
+        "name": "Lencana Hati Lambang",
+        "name_en": "Crest Heart Badge",
+        "price": 360,
+        "rarity": "common",
+        "style": {
+          "anim": "pulse",
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "form": "shield",
+          "glyph": "heart"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_flame_shield",
+        "kind": "badge",
+        "min_level": 1,
+        "name": "Lencana Api Lambang",
+        "name_en": "Crest Flame Badge",
+        "price": 600,
+        "rarity": "rare",
+        "style": {
+          "anim": "spin",
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "form": "shield",
+          "glyph": "flame"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_gem_shield",
+        "kind": "badge",
+        "min_level": 2,
+        "name": "Lencana Permata Lambang",
+        "name_en": "Crest Gem Badge",
+        "price": 1150,
+        "rarity": "rare",
+        "style": {
+          "anim": "glow",
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "form": "shield",
+          "glyph": "gem"
+        }
+      },
+      {
+        "desc": "Kosmetik Legendaris. Orisinal NorthGames.",
+        "desc_en": "Legendary cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_moon_shield",
+        "kind": "badge",
+        "min_level": 30,
+        "name": "Lencana Bulan Lambang",
+        "name_en": "Crest Moon Badge",
+        "price": 25000,
+        "rarity": "legendary",
+        "style": {
+          "anim": "bounce",
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "form": "shield",
+          "glyph": "moon"
+        }
+      },
+      {
+        "desc": "Kosmetik Mitos. Orisinal NorthGames.",
+        "desc_en": "Mythic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_sun_shield",
+        "kind": "badge",
+        "min_level": 36,
+        "name": "Lencana Matahari Lambang",
+        "name_en": "Crest Sun Badge",
+        "price": 54000,
+        "rarity": "mythic",
+        "style": {
+          "anim": "still",
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "form": "shield",
+          "glyph": "sun"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_leaf_shield",
+        "kind": "badge",
+        "min_level": 5,
+        "name": "Lencana Daun Lambang",
+        "name_en": "Crest Leaf Badge",
+        "price": 1300,
+        "rarity": "rare",
+        "style": {
+          "anim": "pulse",
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "form": "shield",
+          "glyph": "leaf"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_skull_shield",
+        "kind": "badge",
+        "min_level": 1,
+        "name": "Lencana Tengkorak Lambang",
+        "name_en": "Crest Skull Badge",
+        "price": 1800,
+        "rarity": "rare",
+        "style": {
+          "anim": "spin",
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "form": "shield",
+          "glyph": "skull"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_shield_shield",
+        "kind": "badge",
+        "min_level": 2,
+        "name": "Lencana Perisai Lambang",
+        "name_en": "Crest Shield Badge",
+        "price": 900,
+        "rarity": "rare",
+        "style": {
+          "anim": "glow",
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "form": "shield",
+          "glyph": "shield"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_sword_shield",
+        "kind": "badge",
+        "min_level": 13,
+        "name": "Lencana Pedang Lambang",
+        "name_en": "Crest Sword Badge",
+        "price": 5800,
+        "rarity": "epic",
+        "style": {
+          "anim": "bounce",
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "form": "shield",
+          "glyph": "sword"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_pad_shield",
+        "kind": "badge",
+        "min_level": 14,
+        "name": "Lencana Stik Lambang",
+        "name_en": "Crest Gamepad Badge",
+        "price": 7800,
+        "rarity": "epic",
+        "style": {
+          "anim": "still",
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "form": "shield",
+          "glyph": "pad"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_rocket_shield",
+        "kind": "badge",
+        "min_level": 1,
+        "name": "Lencana Roket Lambang",
+        "name_en": "Crest Rocket Badge",
+        "price": 230,
+        "rarity": "common",
+        "style": {
+          "anim": "pulse",
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "form": "shield",
+          "glyph": "rocket"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_planet_shield",
+        "kind": "badge",
+        "min_level": 1,
+        "name": "Lencana Planet Lambang",
+        "name_en": "Crest Planet Badge",
+        "price": 380,
+        "rarity": "common",
+        "style": {
+          "anim": "spin",
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "form": "shield",
+          "glyph": "planet"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_music_shield",
+        "kind": "badge",
+        "min_level": 1,
+        "name": "Lencana Nada Lambang",
+        "name_en": "Crest Music Badge",
+        "price": 120,
+        "rarity": "common",
+        "style": {
+          "anim": "glow",
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "form": "shield",
+          "glyph": "music"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_trophy_shield",
+        "kind": "badge",
+        "min_level": 1,
+        "name": "Lencana Piala Lambang",
+        "name_en": "Crest Trophy Badge",
+        "price": 270,
+        "rarity": "common",
+        "style": {
+          "anim": "bounce",
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "form": "shield",
+          "glyph": "trophy"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_eye_shield",
+        "kind": "badge",
+        "min_level": 1,
+        "name": "Lencana Mata Lambang",
+        "name_en": "Crest Eye Badge",
+        "price": 420,
+        "rarity": "common",
+        "style": {
+          "anim": "still",
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "form": "shield",
+          "glyph": "eye"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_wave_shield",
+        "kind": "badge",
+        "min_level": 1,
+        "name": "Lencana Ombak Lambang",
+        "name_en": "Crest Wave Badge",
+        "price": 160,
+        "rarity": "common",
+        "style": {
+          "anim": "pulse",
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "form": "shield",
+          "glyph": "wave"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_paw_diamond",
+        "kind": "badge",
+        "min_level": 1,
+        "name": "Lencana Cakar Wajik",
+        "name_en": "Diamond Paw Badge",
+        "price": 310,
+        "rarity": "common",
+        "style": {
+          "anim": "glow",
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "form": "diamond",
+          "glyph": "paw"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_star_diamond",
+        "kind": "badge",
+        "min_level": 11,
+        "name": "Lencana Bintang Wajik",
+        "name_en": "Diamond Star Badge",
+        "price": 7400,
+        "rarity": "epic",
+        "style": {
+          "anim": "bounce",
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "form": "diamond",
+          "glyph": "star"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_crown_diamond",
+        "kind": "badge",
+        "min_level": 3,
+        "name": "Lencana Mahkota Wajik",
+        "name_en": "Diamond Crown Badge",
+        "price": 950,
+        "rarity": "rare",
+        "style": {
+          "anim": "still",
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "form": "diamond",
+          "glyph": "crown"
+        }
+      },
+      {
+        "desc": "Kosmetik Legendaris. Orisinal NorthGames.",
+        "desc_en": "Legendary cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_bolt_diamond",
+        "kind": "badge",
+        "min_level": 30,
+        "name": "Lencana Petir Wajik",
+        "name_en": "Diamond Bolt Badge",
+        "price": 22500,
+        "rarity": "legendary",
+        "style": {
+          "anim": "pulse",
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "form": "diamond",
+          "glyph": "bolt"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_heart_diamond",
+        "kind": "badge",
+        "min_level": 14,
+        "name": "Lencana Hati Wajik",
+        "name_en": "Diamond Heart Badge",
+        "price": 8000,
+        "rarity": "epic",
+        "style": {
+          "anim": "spin",
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "form": "diamond",
+          "glyph": "heart"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_flame_diamond",
+        "kind": "badge",
+        "min_level": 15,
+        "name": "Lencana Api Wajik",
+        "name_en": "Diamond Flame Badge",
+        "price": 4400,
+        "rarity": "epic",
+        "style": {
+          "anim": "glow",
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "form": "diamond",
+          "glyph": "flame"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_gem_diamond",
+        "kind": "badge",
+        "min_level": 2,
+        "name": "Lencana Permata Wajik",
+        "name_en": "Diamond Gem Badge",
+        "price": 1600,
+        "rarity": "rare",
+        "style": {
+          "anim": "bounce",
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "form": "diamond",
+          "glyph": "gem"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_moon_diamond",
+        "kind": "badge",
+        "min_level": 3,
+        "name": "Lencana Bulan Wajik",
+        "name_en": "Diamond Moon Badge",
+        "price": 700,
+        "rarity": "rare",
+        "style": {
+          "anim": "still",
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "form": "diamond",
+          "glyph": "moon"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_sun_diamond",
+        "kind": "badge",
+        "min_level": 4,
+        "name": "Lencana Matahari Wajik",
+        "name_en": "Diamond Sun Badge",
+        "price": 1200,
+        "rarity": "rare",
+        "style": {
+          "anim": "pulse",
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "form": "diamond",
+          "glyph": "sun"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_leaf_diamond",
+        "kind": "badge",
+        "min_level": 8,
+        "name": "Lencana Daun Wajik",
+        "name_en": "Diamond Leaf Badge",
+        "price": 7000,
+        "rarity": "epic",
+        "style": {
+          "anim": "spin",
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "form": "diamond",
+          "glyph": "leaf"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_skull_diamond",
+        "kind": "badge",
+        "min_level": 1,
+        "name": "Lencana Tengkorak Wajik",
+        "name_en": "Diamond Skull Badge",
+        "price": 170,
+        "rarity": "common",
+        "style": {
+          "anim": "glow",
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "form": "diamond",
+          "glyph": "skull"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_shield_diamond",
+        "kind": "badge",
+        "min_level": 1,
+        "name": "Lencana Perisai Wajik",
+        "name_en": "Diamond Shield Badge",
+        "price": 320,
+        "rarity": "common",
+        "style": {
+          "anim": "bounce",
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "form": "diamond",
+          "glyph": "shield"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_sword_diamond",
+        "kind": "badge",
+        "min_level": 3,
+        "name": "Lencana Pedang Wajik",
+        "name_en": "Diamond Sword Badge",
+        "price": 1900,
+        "rarity": "rare",
+        "style": {
+          "anim": "still",
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "form": "diamond",
+          "glyph": "sword"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_pad_diamond",
+        "kind": "badge",
+        "min_level": 1,
+        "name": "Lencana Stik Wajik",
+        "name_en": "Diamond Gamepad Badge",
+        "price": 210,
+        "rarity": "common",
+        "style": {
+          "anim": "pulse",
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "form": "diamond",
+          "glyph": "pad"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_rocket_diamond",
+        "kind": "badge",
+        "min_level": 1,
+        "name": "Lencana Roket Wajik",
+        "name_en": "Diamond Rocket Badge",
+        "price": 360,
+        "rarity": "common",
+        "style": {
+          "anim": "spin",
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "form": "diamond",
+          "glyph": "rocket"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_planet_diamond",
+        "kind": "badge",
+        "min_level": 1,
+        "name": "Lencana Planet Wajik",
+        "name_en": "Diamond Planet Badge",
+        "price": 100,
+        "rarity": "common",
+        "style": {
+          "anim": "glow",
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "form": "diamond",
+          "glyph": "planet"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_music_diamond",
+        "kind": "badge",
+        "min_level": 1,
+        "name": "Lencana Nada Wajik",
+        "name_en": "Diamond Music Badge",
+        "price": 250,
+        "rarity": "common",
+        "style": {
+          "anim": "bounce",
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "form": "diamond",
+          "glyph": "music"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_trophy_diamond",
+        "kind": "badge",
+        "min_level": 5,
+        "name": "Lencana Piala Wajik",
+        "name_en": "Diamond Trophy Badge",
+        "price": 6600,
+        "rarity": "epic",
+        "style": {
+          "anim": "still",
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "form": "diamond",
+          "glyph": "trophy"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_eye_diamond",
+        "kind": "badge",
+        "min_level": 4,
+        "name": "Lencana Mata Wajik",
+        "name_en": "Diamond Eye Badge",
+        "price": 750,
+        "rarity": "rare",
+        "style": {
+          "anim": "pulse",
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "form": "diamond",
+          "glyph": "eye"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "badge_wave_diamond",
+        "kind": "badge",
+        "min_level": 1,
+        "name": "Lencana Ombak Wajik",
+        "name_en": "Diamond Wave Badge",
+        "price": 290,
+        "rarity": "common",
+        "style": {
+          "anim": "spin",
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "form": "diamond",
+          "glyph": "wave"
+        }
+      },
+      {
+        "desc": "Kosmetik Legendaris. Orisinal NorthGames.",
+        "desc_en": "Legendary cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_gradient_neon",
+        "kind": "banner",
+        "min_level": 15,
+        "name": "Spanduk Gradasi Neon",
+        "name_en": "Neon Gradient Banner",
+        "price": 25000,
+        "rarity": "legendary",
+        "style": {
+          "anim": "drift",
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "pattern": "gradient"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_gradient_cosmic",
+        "kind": "banner",
+        "min_level": 6,
+        "name": "Spanduk Gradasi Kosmik",
+        "name_en": "Cosmic Gradient Banner",
+        "price": 3200,
+        "rarity": "epic",
+        "style": {
+          "anim": "still",
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "pattern": "gradient"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_gradient_ocean",
+        "kind": "banner",
+        "min_level": 1,
+        "name": "Spanduk Gradasi Samudra",
+        "name_en": "Ocean Gradient Banner",
+        "price": 300,
+        "rarity": "common",
+        "style": {
+          "anim": "still",
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "pattern": "gradient"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_gradient_sunset",
+        "kind": "banner",
+        "min_level": 1,
+        "name": "Spanduk Gradasi Senja",
+        "name_en": "Sunset Gradient Banner",
+        "price": 440,
+        "rarity": "common",
+        "style": {
+          "anim": "drift",
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "pattern": "gradient"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_gradient_gold",
+        "kind": "banner",
+        "min_level": 1,
+        "name": "Spanduk Gradasi Emas",
+        "name_en": "Gold Gradient Banner",
+        "price": 190,
+        "rarity": "common",
+        "style": {
+          "anim": "still",
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "pattern": "gradient"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_stripes_neon",
+        "kind": "banner",
+        "min_level": 1,
+        "name": "Spanduk Garis Neon",
+        "name_en": "Neon Stripes Banner",
+        "price": 340,
+        "rarity": "common",
+        "style": {
+          "anim": "still",
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "pattern": "stripes"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_stripes_cosmic",
+        "kind": "banner",
+        "min_level": 11,
+        "name": "Spanduk Garis Kosmik",
+        "name_en": "Cosmic Stripes Banner",
+        "price": 7800,
+        "rarity": "epic",
+        "style": {
+          "anim": "still",
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "pattern": "stripes"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_stripes_ocean",
+        "kind": "banner",
+        "min_level": 1,
+        "name": "Spanduk Garis Samudra",
+        "name_en": "Ocean Stripes Banner",
+        "price": 230,
+        "rarity": "common",
+        "style": {
+          "anim": "drift",
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "pattern": "stripes"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_stripes_sunset",
+        "kind": "banner",
+        "min_level": 1,
+        "name": "Spanduk Garis Senja",
+        "name_en": "Sunset Stripes Banner",
+        "price": 380,
+        "rarity": "common",
+        "style": {
+          "anim": "still",
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "pattern": "stripes"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_stripes_gold",
+        "kind": "banner",
+        "min_level": 5,
+        "name": "Spanduk Garis Emas",
+        "name_en": "Gold Stripes Banner",
+        "price": 650,
+        "rarity": "rare",
+        "style": {
+          "anim": "still",
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "pattern": "stripes"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_dots_neon",
+        "kind": "banner",
+        "min_level": 1,
+        "name": "Spanduk Titik Neon",
+        "name_en": "Neon Dots Banner",
+        "price": 1200,
+        "rarity": "rare",
+        "style": {
+          "anim": "still",
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "pattern": "dots"
+        }
+      },
+      {
+        "desc": "Kosmetik Legendaris. Orisinal NorthGames.",
+        "desc_en": "Legendary cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_dots_cosmic",
+        "kind": "banner",
+        "min_level": 26,
+        "name": "Spanduk Titik Kosmik",
+        "name_en": "Cosmic Dots Banner",
+        "price": 26000,
+        "rarity": "legendary",
+        "style": {
+          "anim": "drift",
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "pattern": "dots"
+        }
+      },
+      {
+        "desc": "Kosmetik Mitos. Orisinal NorthGames.",
+        "desc_en": "Mythic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_dots_ocean",
+        "kind": "banner",
+        "min_level": 42,
+        "name": "Spanduk Titik Samudra",
+        "name_en": "Ocean Dots Banner",
+        "price": 57000,
+        "rarity": "mythic",
+        "style": {
+          "anim": "still",
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "pattern": "dots"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_dots_sunset",
+        "kind": "banner",
+        "min_level": 4,
+        "name": "Spanduk Titik Senja",
+        "name_en": "Sunset Dots Banner",
+        "price": 1300,
+        "rarity": "rare",
+        "style": {
+          "anim": "still",
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "pattern": "dots"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_dots_gold",
+        "kind": "banner",
+        "min_level": 5,
+        "name": "Spanduk Titik Emas",
+        "name_en": "Gold Dots Banner",
+        "price": 1850,
+        "rarity": "rare",
+        "style": {
+          "anim": "drift",
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "pattern": "dots"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_grid_neon",
+        "kind": "banner",
+        "min_level": 1,
+        "name": "Spanduk Kisi Neon",
+        "name_en": "Neon Grid Banner",
+        "price": 950,
+        "rarity": "rare",
+        "style": {
+          "anim": "drift",
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "pattern": "grid"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_grid_cosmic",
+        "kind": "banner",
+        "min_level": 10,
+        "name": "Spanduk Kisi Kosmik",
+        "name_en": "Cosmic Grid Banner",
+        "price": 5900,
+        "rarity": "epic",
+        "style": {
+          "anim": "still",
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "pattern": "grid"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_grid_ocean",
+        "kind": "banner",
+        "min_level": 11,
+        "name": "Spanduk Kisi Samudra",
+        "name_en": "Ocean Grid Banner",
+        "price": 8000,
+        "rarity": "epic",
+        "style": {
+          "anim": "still",
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "pattern": "grid"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_grid_sunset",
+        "kind": "banner",
+        "min_level": 1,
+        "name": "Spanduk Kisi Senja",
+        "name_en": "Sunset Grid Banner",
+        "price": 240,
+        "rarity": "common",
+        "style": {
+          "anim": "drift",
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "pattern": "grid"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_grid_gold",
+        "kind": "banner",
+        "min_level": 1,
+        "name": "Spanduk Kisi Emas",
+        "name_en": "Gold Grid Banner",
+        "price": 390,
+        "rarity": "common",
+        "style": {
+          "anim": "still",
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "pattern": "grid"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_waves_neon",
+        "kind": "banner",
+        "min_level": 1,
+        "name": "Spanduk Gelombang Neon",
+        "name_en": "Neon Waves Banner",
+        "price": 130,
+        "rarity": "common",
+        "style": {
+          "anim": "still",
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "pattern": "waves"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_waves_cosmic",
+        "kind": "banner",
+        "min_level": 1,
+        "name": "Spanduk Gelombang Kosmik",
+        "name_en": "Cosmic Waves Banner",
+        "price": 280,
+        "rarity": "common",
+        "style": {
+          "anim": "still",
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "pattern": "waves"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_waves_ocean",
+        "kind": "banner",
+        "min_level": 1,
+        "name": "Spanduk Gelombang Samudra",
+        "name_en": "Ocean Waves Banner",
+        "price": 430,
+        "rarity": "common",
+        "style": {
+          "anim": "drift",
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "pattern": "waves"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_waves_sunset",
+        "kind": "banner",
+        "min_level": 1,
+        "name": "Spanduk Gelombang Senja",
+        "name_en": "Sunset Waves Banner",
+        "price": 170,
+        "rarity": "common",
+        "style": {
+          "anim": "still",
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "pattern": "waves"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_waves_gold",
+        "kind": "banner",
+        "min_level": 1,
+        "name": "Spanduk Gelombang Emas",
+        "name_en": "Gold Waves Banner",
+        "price": 320,
+        "rarity": "common",
+        "style": {
+          "anim": "still",
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "pattern": "waves"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_stars_neon",
+        "kind": "banner",
+        "min_level": 8,
+        "name": "Spanduk Bintang Neon",
+        "name_en": "Neon Stars Banner",
+        "price": 7600,
+        "rarity": "epic",
+        "style": {
+          "anim": "still",
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "pattern": "stars"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_nebula",
+        "kind": "banner",
+        "min_level": 1,
+        "name": "Spanduk Nebula",
+        "name_en": "Nebula Banner",
+        "price": 400,
+        "rarity": "common",
+        "style": {
+          "anim": "still",
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "from": "#2A0A3A",
+          "pattern": "stars",
+          "to": "#7B1E8F"
+        }
+      },
+      {
+        "desc": "Kosmetik Legendaris. Orisinal NorthGames.",
+        "desc_en": "Legendary cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_stars_ocean",
+        "kind": "banner",
+        "min_level": 26,
+        "name": "Spanduk Bintang Samudra",
+        "name_en": "Ocean Stars Banner",
+        "price": 23000,
+        "rarity": "legendary",
+        "style": {
+          "anim": "still",
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "pattern": "stars"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_stars_sunset",
+        "kind": "banner",
+        "min_level": 11,
+        "name": "Spanduk Bintang Senja",
+        "name_en": "Sunset Stars Banner",
+        "price": 2600,
+        "rarity": "epic",
+        "style": {
+          "anim": "still",
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "pattern": "stars"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_stars_gold",
+        "kind": "banner",
+        "min_level": 12,
+        "name": "Spanduk Bintang Emas",
+        "name_en": "Gold Stars Banner",
+        "price": 4600,
+        "rarity": "epic",
+        "style": {
+          "anim": "drift",
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "pattern": "stars"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_aurora",
+        "kind": "banner",
+        "min_level": 1,
+        "name": "Spanduk Aurora",
+        "name_en": "Aurora Banner",
+        "price": 400,
+        "rarity": "common",
+        "style": {
+          "anim": "drift",
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "from": "#2BFF1A",
+          "pattern": "aurora",
+          "to": "#7B1E8F"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_aurora_cosmic",
+        "kind": "banner",
+        "min_level": 2,
+        "name": "Spanduk Aurora Kosmik",
+        "name_en": "Cosmic Aurora Banner",
+        "price": 750,
+        "rarity": "rare",
+        "style": {
+          "anim": "still",
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "pattern": "aurora"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_aurora_ocean",
+        "kind": "banner",
+        "min_level": 3,
+        "name": "Spanduk Aurora Samudra",
+        "name_en": "Ocean Aurora Banner",
+        "price": 1250,
+        "rarity": "rare",
+        "style": {
+          "anim": "still",
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "pattern": "aurora"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_aurora_sunset",
+        "kind": "banner",
+        "min_level": 5,
+        "name": "Spanduk Aurora Senja",
+        "name_en": "Sunset Aurora Banner",
+        "price": 7200,
+        "rarity": "epic",
+        "style": {
+          "anim": "drift",
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "pattern": "aurora"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_aurora_gold",
+        "kind": "banner",
+        "min_level": 1,
+        "name": "Spanduk Aurora Emas",
+        "name_en": "Gold Aurora Banner",
+        "price": 180,
+        "rarity": "common",
+        "style": {
+          "anim": "still",
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "pattern": "aurora"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_circuit_neon",
+        "kind": "banner",
+        "min_level": 1,
+        "name": "Spanduk Sirkuit Neon",
+        "name_en": "Neon Circuit Banner",
+        "price": 330,
+        "rarity": "common",
+        "style": {
+          "anim": "still",
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "pattern": "circuit"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_circuit_cosmic",
+        "kind": "banner",
+        "min_level": 2,
+        "name": "Spanduk Sirkuit Kosmik",
+        "name_en": "Cosmic Circuit Banner",
+        "price": 1900,
+        "rarity": "rare",
+        "style": {
+          "anim": "still",
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "pattern": "circuit"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_circuit_ocean",
+        "kind": "banner",
+        "min_level": 1,
+        "name": "Spanduk Sirkuit Samudra",
+        "name_en": "Ocean Circuit Banner",
+        "price": 220,
+        "rarity": "common",
+        "style": {
+          "anim": "drift",
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "pattern": "circuit"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_circuit_sunset",
+        "kind": "banner",
+        "min_level": 1,
+        "name": "Spanduk Sirkuit Senja",
+        "name_en": "Sunset Circuit Banner",
+        "price": 370,
+        "rarity": "common",
+        "style": {
+          "anim": "still",
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "pattern": "circuit"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_circuit_gold",
+        "kind": "banner",
+        "min_level": 1,
+        "name": "Spanduk Sirkuit Emas",
+        "name_en": "Gold Circuit Banner",
+        "price": 120,
+        "rarity": "common",
+        "style": {
+          "anim": "still",
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "pattern": "circuit"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_triangles_neon",
+        "kind": "banner",
+        "min_level": 1,
+        "name": "Spanduk Segitiga Neon",
+        "name_en": "Neon Triangles Banner",
+        "price": 260,
+        "rarity": "common",
+        "style": {
+          "anim": "still",
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "pattern": "triangles"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_triangles_cosmic",
+        "kind": "banner",
+        "min_level": 13,
+        "name": "Spanduk Segitiga Kosmik",
+        "name_en": "Cosmic Triangles Banner",
+        "price": 6800,
+        "rarity": "epic",
+        "style": {
+          "anim": "drift",
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "pattern": "triangles"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_triangles_ocean",
+        "kind": "banner",
+        "min_level": 3,
+        "name": "Spanduk Segitiga Samudra",
+        "name_en": "Ocean Triangles Banner",
+        "price": 800,
+        "rarity": "rare",
+        "style": {
+          "anim": "still",
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "pattern": "triangles"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_triangles_sunset",
+        "kind": "banner",
+        "min_level": 1,
+        "name": "Spanduk Segitiga Senja",
+        "name_en": "Sunset Triangles Banner",
+        "price": 300,
+        "rarity": "common",
+        "style": {
+          "anim": "still",
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "pattern": "triangles"
+        }
+      },
+      {
+        "desc": "Kosmetik Mitos. Orisinal NorthGames.",
+        "desc_en": "Mythic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_triangles_gold",
+        "kind": "banner",
+        "min_level": 32,
+        "name": "Spanduk Segitiga Emas",
+        "name_en": "Gold Triangles Banner",
+        "price": 137000,
+        "rarity": "mythic",
+        "style": {
+          "anim": "drift",
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "pattern": "triangles"
+        }
+      },
+      {
+        "desc": "Kosmetik Legendaris. Orisinal NorthGames.",
+        "desc_en": "Legendary cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_hexes_neon",
+        "kind": "banner",
+        "min_level": 28,
+        "name": "Spanduk Sarang Neon",
+        "name_en": "Neon Honeycomb Banner",
+        "price": 15000,
+        "rarity": "legendary",
+        "style": {
+          "anim": "drift",
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "pattern": "hexes"
+        }
+      },
+      {
+        "desc": "Kosmetik Dewa. Orisinal NorthGames.",
+        "desc_en": "Divine cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_hexes_cosmic",
+        "kind": "banner",
+        "min_level": 65,
+        "name": "Spanduk Sarang Kosmik",
+        "name_en": "Cosmic Honeycomb Banner",
+        "price": 690000,
+        "rarity": "divine",
+        "style": {
+          "anim": "still",
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "pattern": "hexes"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_hexes_ocean",
+        "kind": "banner",
+        "min_level": 3,
+        "name": "Spanduk Sarang Samudra",
+        "name_en": "Ocean Honeycomb Banner",
+        "price": 1950,
+        "rarity": "rare",
+        "style": {
+          "anim": "still",
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "pattern": "hexes"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_hexes_sunset",
+        "kind": "banner",
+        "min_level": 4,
+        "name": "Spanduk Sarang Senja",
+        "name_en": "Sunset Honeycomb Banner",
+        "price": 1050,
+        "rarity": "rare",
+        "style": {
+          "anim": "drift",
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "pattern": "hexes"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_hexes_gold",
+        "kind": "banner",
+        "min_level": 1,
+        "name": "Spanduk Sarang Emas",
+        "name_en": "Gold Honeycomb Banner",
+        "price": 380,
+        "rarity": "common",
+        "style": {
+          "anim": "still",
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "pattern": "hexes"
+        }
+      },
+      {
+        "desc": "Kosmetik Legendaris. Orisinal NorthGames.",
+        "desc_en": "Legendary cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_rays_neon",
+        "kind": "banner",
+        "min_level": 17,
+        "name": "Spanduk Sinar Neon",
+        "name_en": "Neon Rays Banner",
+        "price": 11500,
+        "rarity": "legendary",
+        "style": {
+          "anim": "still",
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "pattern": "rays"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_rays_cosmic",
+        "kind": "banner",
+        "min_level": 12,
+        "name": "Spanduk Sinar Kosmik",
+        "name_en": "Cosmic Rays Banner",
+        "price": 4900,
+        "rarity": "epic",
+        "style": {
+          "anim": "still",
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "pattern": "rays"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_rays_ocean",
+        "kind": "banner",
+        "min_level": 1,
+        "name": "Spanduk Sinar Samudra",
+        "name_en": "Ocean Rays Banner",
+        "price": 420,
+        "rarity": "common",
+        "style": {
+          "anim": "drift",
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "pattern": "rays"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_rays_sunset",
+        "kind": "banner",
+        "min_level": 1,
+        "name": "Spanduk Sinar Senja",
+        "name_en": "Sunset Rays Banner",
+        "price": 170,
+        "rarity": "common",
+        "style": {
+          "anim": "still",
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "pattern": "rays"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_rays_gold",
+        "kind": "banner",
+        "min_level": 1,
+        "name": "Spanduk Sinar Emas",
+        "name_en": "Gold Rays Banner",
+        "price": 320,
+        "rarity": "common",
+        "style": {
+          "anim": "still",
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "pattern": "rays"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_checker_neon",
+        "kind": "banner",
+        "min_level": 1,
+        "name": "Spanduk Catur Neon",
+        "name_en": "Neon Checker Banner",
+        "price": 460,
+        "rarity": "common",
+        "style": {
+          "anim": "still",
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "pattern": "checker"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_checker_cosmic",
+        "kind": "banner",
+        "min_level": 6,
+        "name": "Spanduk Catur Kosmik",
+        "name_en": "Cosmic Checker Banner",
+        "price": 4000,
+        "rarity": "epic",
+        "style": {
+          "anim": "drift",
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "pattern": "checker"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_checker_ocean",
+        "kind": "banner",
+        "min_level": 1,
+        "name": "Spanduk Catur Samudra",
+        "name_en": "Ocean Checker Banner",
+        "price": 360,
+        "rarity": "common",
+        "style": {
+          "anim": "still",
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "pattern": "checker"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_checker_sunset",
+        "kind": "banner",
+        "min_level": 1,
+        "name": "Spanduk Catur Senja",
+        "name_en": "Sunset Checker Banner",
+        "price": 100,
+        "rarity": "common",
+        "style": {
+          "anim": "still",
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "pattern": "checker"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "banner_checker_gold",
+        "kind": "banner",
+        "min_level": 5,
+        "name": "Spanduk Catur Emas",
+        "name_en": "Gold Checker Banner",
+        "price": 1100,
+        "rarity": "rare",
+        "style": {
+          "anim": "drift",
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "pattern": "checker"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "theme_ocean",
+        "kind": "theme",
+        "min_level": 1,
+        "name": "Tema Samudra",
+        "name_en": "Ocean Theme",
+        "price": 200,
+        "rarity": "common",
+        "style": {
+          "accent": "#2BD4FF",
+          "bg": "#0A3A5A"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "theme_sunset",
+        "kind": "theme",
+        "min_level": 1,
+        "name": "Tema Senja",
+        "name_en": "Sunset Theme",
+        "price": 200,
+        "rarity": "common",
+        "style": {
+          "accent": "#FF8A3D",
+          "bg": "#5A1035"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "theme_lime",
+        "kind": "theme",
+        "min_level": 1,
+        "name": "Tema Limau",
+        "name_en": "Lime Theme",
+        "price": 380,
+        "rarity": "common",
+        "style": {
+          "accent": "#8CFF40",
+          "bg": "#1A3A05"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "theme_orchid",
+        "kind": "theme",
+        "min_level": 1,
+        "name": "Tema Anggrek",
+        "name_en": "Orchid Theme",
+        "price": 130,
+        "rarity": "common",
+        "style": {
+          "accent": "#C06BFF",
+          "bg": "#3A0A4A"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "theme_rose",
+        "kind": "theme",
+        "min_level": 1,
+        "name": "Tema Mawar",
+        "name_en": "Rose Theme",
+        "price": 280,
+        "rarity": "common",
+        "style": {
+          "accent": "#FF4D8D",
+          "bg": "#4A0A25"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "theme_amber",
+        "kind": "theme",
+        "min_level": 10,
+        "name": "Tema Amber",
+        "name_en": "Amber Theme",
+        "price": 7000,
+        "rarity": "epic",
+        "style": {
+          "accent": "#F5C542",
+          "bg": "#4A3505"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "theme_mint",
+        "kind": "theme",
+        "min_level": 2,
+        "name": "Tema Mint",
+        "name_en": "Mint Theme",
+        "price": 850,
+        "rarity": "rare",
+        "style": {
+          "accent": "#3DFFC0",
+          "bg": "#05402F"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "theme_ice",
+        "kind": "theme",
+        "min_level": 1,
+        "name": "Tema Es",
+        "name_en": "Ice Theme",
+        "price": 320,
+        "rarity": "common",
+        "style": {
+          "accent": "#9FE8FF",
+          "bg": "#123A4A"
+        }
+      },
+      {
+        "desc": "Kosmetik Mitos. Orisinal NorthGames.",
+        "desc_en": "Mythic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "theme_lava",
+        "kind": "theme",
+        "min_level": 38,
+        "name": "Tema Lava",
+        "name_en": "Lava Theme",
+        "price": 141000,
+        "rarity": "mythic",
+        "style": {
+          "accent": "#FF5A1F",
+          "bg": "#4A1205"
+        }
+      },
+      {
+        "desc": "Kosmetik Legendaris. Orisinal NorthGames.",
+        "desc_en": "Legendary cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "theme_forest",
+        "kind": "theme",
+        "min_level": 24,
+        "name": "Tema Hutan",
+        "name_en": "Forest Theme",
+        "price": 15500,
+        "rarity": "legendary",
+        "style": {
+          "accent": "#4CD964",
+          "bg": "#0F3A1A"
+        }
+      },
+      {
+        "desc": "Kosmetik Dewa. Orisinal NorthGames.",
+        "desc_en": "Divine cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "theme_candy",
+        "kind": "theme",
+        "min_level": 60,
+        "name": "Tema Permen",
+        "name_en": "Candy Theme",
+        "price": 720000,
+        "rarity": "divine",
+        "style": {
+          "accent": "#FF7AD9",
+          "bg": "#4A1A3A"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "theme_cyber",
+        "kind": "theme",
+        "min_level": 2,
+        "name": "Tema Siber",
+        "name_en": "Cyber Theme",
+        "price": 600,
+        "rarity": "rare",
+        "style": {
+          "accent": "#00FFD1",
+          "bg": "#002A3A"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "theme_royal",
+        "kind": "theme",
+        "min_level": 3,
+        "name": "Tema Bangsawan",
+        "name_en": "Royal Theme",
+        "price": 1100,
+        "rarity": "rare",
+        "style": {
+          "accent": "#7A8CFF",
+          "bg": "#141A4A"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "theme_coral",
+        "kind": "theme",
+        "min_level": 1,
+        "name": "Tema Koral",
+        "name_en": "Coral Theme",
+        "price": 400,
+        "rarity": "common",
+        "style": {
+          "accent": "#FF7F6E",
+          "bg": "#4A1A15"
+        }
+      },
+      {
+        "desc": "Kosmetik Legendaris. Orisinal NorthGames.",
+        "desc_en": "Legendary cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "theme_sakura",
+        "kind": "theme",
+        "min_level": 29,
+        "name": "Tema Sakura",
+        "name_en": "Sakura Theme",
+        "price": 12000,
+        "rarity": "legendary",
+        "style": {
+          "accent": "#FFB7D5",
+          "bg": "#4A2535"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "theme_volt",
+        "kind": "theme",
+        "min_level": 9,
+        "name": "Tema Volt",
+        "name_en": "Volt Theme",
+        "price": 5100,
+        "rarity": "epic",
+        "style": {
+          "accent": "#E6FF2B",
+          "bg": "#3A3A05"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "theme_plasma",
+        "kind": "theme",
+        "min_level": 1,
+        "name": "Tema Plasma",
+        "name_en": "Plasma Theme",
+        "price": 440,
+        "rarity": "common",
+        "style": {
+          "accent": "#B44DFF",
+          "bg": "#25054A"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "theme_steel",
+        "kind": "theme",
+        "min_level": 1,
+        "name": "Tema Baja",
+        "name_en": "Steel Theme",
+        "price": 180,
+        "rarity": "common",
+        "style": {
+          "accent": "#A9B8C9",
+          "bg": "#1A222B"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "theme_ruby",
+        "kind": "theme",
+        "min_level": 1,
+        "name": "Tema Rubi",
+        "name_en": "Ruby Theme",
+        "price": 330,
+        "rarity": "common",
+        "style": {
+          "accent": "#FF2E4D",
+          "bg": "#4A050F"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "theme_jade",
+        "kind": "theme",
+        "min_level": 1,
+        "name": "Tema Giok",
+        "name_en": "Jade Theme",
+        "price": 480,
+        "rarity": "common",
+        "style": {
+          "accent": "#2EE6A6",
+          "bg": "#053A2A"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "fx_sparkles",
+        "kind": "avatar_effect",
+        "min_level": 1,
+        "name": "Efek Kilauan",
+        "name_en": "Sparkles Effect",
+        "price": 180,
+        "rarity": "common",
+        "style": {
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "effect": "sparkles"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "fx_orbit",
+        "kind": "avatar_effect",
+        "min_level": 1,
+        "name": "Efek Satelit",
+        "name_en": "Satellites Effect",
+        "price": 320,
+        "rarity": "common",
+        "style": {
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "effect": "orbit"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "fx_flames",
+        "kind": "avatar_effect",
+        "min_level": 1,
+        "name": "Efek Kobaran",
+        "name_en": "Flames Effect",
+        "price": 470,
+        "rarity": "common",
+        "style": {
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "effect": "flames"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "fx_halo",
+        "kind": "avatar_effect",
+        "min_level": 8,
+        "name": "Efek Lingkaran Cahaya",
+        "name_en": "Halo Effect",
+        "price": 4100,
+        "rarity": "epic",
+        "style": {
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "effect": "halo"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "fx_ripple",
+        "kind": "avatar_effect",
+        "min_level": 5,
+        "name": "Efek Riak",
+        "name_en": "Ripple Effect",
+        "price": 1500,
+        "rarity": "rare",
+        "style": {
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "effect": "ripple"
+        }
+      },
+      {
+        "desc": "Kosmetik Legendaris. Orisinal NorthGames.",
+        "desc_en": "Legendary cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "fx_bubbles",
+        "kind": "avatar_effect",
+        "min_level": 20,
+        "name": "Efek Gelembung",
+        "name_en": "Bubbles Effect",
+        "price": 10500,
+        "rarity": "legendary",
+        "style": {
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "effect": "bubbles"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "fx_snow",
+        "kind": "avatar_effect",
+        "min_level": 11,
+        "name": "Efek Salju",
+        "name_en": "Snowfall Effect",
+        "price": 4700,
+        "rarity": "epic",
+        "style": {
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "effect": "snow"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "fx_lightning",
+        "kind": "avatar_effect",
+        "min_level": 12,
+        "name": "Efek Sambaran",
+        "name_en": "Lightning Effect",
+        "price": 6700,
+        "rarity": "epic",
+        "style": {
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "effect": "lightning"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "fx_petals",
+        "kind": "avatar_effect",
+        "min_level": 4,
+        "name": "Efek Kelopak",
+        "name_en": "Petals Effect",
+        "price": 750,
+        "rarity": "rare",
+        "style": {
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "effect": "petals"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "fx_hearts",
+        "kind": "avatar_effect",
+        "min_level": 5,
+        "name": "Efek Hati Melayang",
+        "name_en": "Floating Hearts Effect",
+        "price": 1300,
+        "rarity": "rare",
+        "style": {
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "effect": "hearts"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "fx_pixels",
+        "kind": "avatar_effect",
+        "min_level": 1,
+        "name": "Efek Piksel Terbang",
+        "name_en": "Flying Pixels Effect",
+        "price": 1800,
+        "rarity": "rare",
+        "style": {
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "effect": "pixels"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "fx_glitch",
+        "kind": "avatar_effect",
+        "min_level": 5,
+        "name": "Efek Glitch",
+        "name_en": "Glitch Effect",
+        "price": 3700,
+        "rarity": "epic",
+        "style": {
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "effect": "glitch"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "fx_aura",
+        "kind": "avatar_effect",
+        "min_level": 1,
+        "name": "Efek Aura",
+        "name_en": "Aura Effect",
+        "price": 340,
+        "rarity": "common",
+        "style": {
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "effect": "aura"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "fx_comets",
+        "kind": "avatar_effect",
+        "min_level": 1,
+        "name": "Efek Komet",
+        "name_en": "Comets Effect",
+        "price": 480,
+        "rarity": "common",
+        "style": {
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "effect": "comets"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "fx_runes",
+        "kind": "avatar_effect",
+        "min_level": 5,
+        "name": "Efek Rune",
+        "name_en": "Runes Effect",
+        "price": 1050,
+        "rarity": "rare",
+        "style": {
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "effect": "runes"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "title_rookie",
+        "kind": "title",
+        "min_level": 1,
+        "name": "Gelar: Pendatang Baru",
+        "name_en": "Title: Rookie",
+        "price": 260,
+        "rarity": "common",
+        "style": {
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "style": "plain",
+          "text": "Pendatang Baru",
+          "text_en": "Rookie"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "title_explorer",
+        "kind": "title",
+        "min_level": 2,
+        "name": "Gelar: Penjelajah",
+        "name_en": "Title: Explorer",
+        "price": 1700,
+        "rarity": "rare",
+        "style": {
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "style": "plain",
+          "text": "Penjelajah",
+          "text_en": "Explorer"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "title_collector",
+        "kind": "title",
+        "min_level": 3,
+        "name": "Gelar: Kolektor",
+        "name_en": "Title: Collector",
+        "price": 800,
+        "rarity": "rare",
+        "style": {
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "style": "plain",
+          "text": "Kolektor",
+          "text_en": "Collector"
+        }
+      },
+      {
+        "desc": "Kosmetik Legendaris. Orisinal NorthGames.",
+        "desc_en": "Legendary cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "title_strategist",
+        "kind": "title",
+        "min_level": 18,
+        "name": "Gelar: Ahli Strategi",
+        "name_en": "Title: Strategist",
+        "price": 20000,
+        "rarity": "legendary",
+        "style": {
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "style": "glow",
+          "text": "Ahli Strategi",
+          "text_en": "Strategist"
+        }
+      },
+      {
+        "desc": "Kosmetik Mitos. Orisinal NorthGames.",
+        "desc_en": "Mythic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "title_speedrunner",
+        "kind": "title",
+        "min_level": 34,
+        "name": "Gelar: Pelari Cepat",
+        "name_en": "Title: Speedrunner",
+        "price": 137000,
+        "rarity": "mythic",
+        "style": {
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "style": "glow",
+          "text": "Pelari Cepat",
+          "text_en": "Speedrunner"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "title_night_owl",
+        "kind": "title",
+        "min_level": 1,
+        "name": "Gelar: Burung Hantu Malam",
+        "name_en": "Title: Night Owl",
+        "price": 950,
+        "rarity": "rare",
+        "style": {
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "style": "glow",
+          "text": "Burung Hantu Malam",
+          "text_en": "Night Owl"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "title_pixel_artist",
+        "kind": "title",
+        "min_level": 2,
+        "name": "Gelar: Seniman Piksel",
+        "name_en": "Title: Pixel Artist",
+        "price": 1450,
+        "rarity": "rare",
+        "style": {
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "style": "gradient",
+          "text": "Seniman Piksel",
+          "text_en": "Pixel Artist"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "title_lorekeeper",
+        "kind": "title",
+        "min_level": 3,
+        "name": "Gelar: Penjaga Kisah",
+        "name_en": "Title: Lorekeeper",
+        "price": 1950,
+        "rarity": "rare",
+        "style": {
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "style": "gradient",
+          "text": "Penjaga Kisah",
+          "text_en": "Lorekeeper"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "title_champion",
+        "kind": "title",
+        "min_level": 13,
+        "name": "Gelar: Juara",
+        "name_en": "Title: Champion",
+        "price": 4400,
+        "rarity": "epic",
+        "style": {
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "style": "gradient",
+          "text": "Juara",
+          "text_en": "Champion"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "title_nusantara_hero",
+        "kind": "title",
+        "min_level": 14,
+        "name": "Gelar: Pahlawan Nusantara",
+        "name_en": "Title: Nusantara Hero",
+        "price": 6400,
+        "rarity": "epic",
+        "style": {
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "style": "gradient",
+          "text": "Pahlawan Nusantara",
+          "text_en": "Nusantara Hero"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "title_void_walker",
+        "kind": "title",
+        "min_level": 1,
+        "name": "Gelar: Penjelajah Hampa",
+        "name_en": "Title: Void Walker",
+        "price": 130,
+        "rarity": "common",
+        "style": {
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "style": "animated",
+          "text": "Penjelajah Hampa",
+          "text_en": "Void Walker"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "title_star_forger",
+        "kind": "title",
+        "min_level": 1,
+        "name": "Gelar: Penempa Bintang",
+        "name_en": "Title: Star Forger",
+        "price": 280,
+        "rarity": "common",
+        "style": {
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "style": "animated",
+          "text": "Penempa Bintang",
+          "text_en": "Star Forger"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "title_legend",
+        "kind": "title",
+        "min_level": 1,
+        "name": "Gelar: Legenda Hidup",
+        "name_en": "Title: Living Legend",
+        "price": 420,
+        "rarity": "common",
+        "style": {
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "style": "animated",
+          "text": "Legenda Hidup",
+          "text_en": "Living Legend"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "title_cosmic_sage",
+        "kind": "title",
+        "min_level": 1,
+        "name": "Gelar: Resi Kosmik",
+        "name_en": "Title: Cosmic Sage",
+        "price": 170,
+        "rarity": "common",
+        "style": {
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "style": "animated",
+          "text": "Resi Kosmik",
+          "text_en": "Cosmic Sage"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "title_north_star",
+        "kind": "title",
+        "min_level": 1,
+        "name": "Gelar: Bintang Utara",
+        "name_en": "Title: North Star",
+        "price": 320,
+        "rarity": "common",
+        "style": {
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "style": "animated",
+          "text": "Bintang Utara",
+          "text_en": "North Star"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "name_neon",
+        "kind": "name_color",
+        "min_level": 1,
+        "name": "Warna Nama Neon",
+        "name_en": "Neon Name Color",
+        "price": 1800,
+        "rarity": "rare",
+        "style": {
+          "c1": "#2BFF1A",
+          "mode": "solid"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "name_violet",
+        "kind": "name_color",
+        "min_level": 2,
+        "name": "Warna Nama Violet",
+        "name_en": "Violet Name Color",
+        "price": 900,
+        "rarity": "rare",
+        "style": {
+          "c1": "#C06BFF",
+          "mode": "solid"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "name_sky",
+        "kind": "name_color",
+        "min_level": 3,
+        "name": "Warna Nama Langit",
+        "name_en": "Sky Name Color",
+        "price": 1400,
+        "rarity": "rare",
+        "style": {
+          "c1": "#2BD4FF",
+          "mode": "solid"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "name_tangerine",
+        "kind": "name_color",
+        "min_level": 8,
+        "name": "Warna Nama Jeruk",
+        "name_en": "Tangerine Name Color",
+        "price": 7700,
+        "rarity": "epic",
+        "style": {
+          "c1": "#FF8A3D",
+          "mode": "solid"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "name_gold",
+        "kind": "name_color",
+        "min_level": 1,
+        "name": "Warna Nama Emas",
+        "name_en": "Gold Name Color",
+        "price": 220,
+        "rarity": "common",
+        "style": {
+          "c1": "#F5C542",
+          "mode": "solid"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "name_rose",
+        "kind": "name_color",
+        "min_level": 1,
+        "name": "Warna Nama Mawar",
+        "name_en": "Rose Name Color",
+        "price": 370,
+        "rarity": "common",
+        "style": {
+          "c1": "#FF4D8D",
+          "mode": "solid"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "name_mint",
+        "kind": "name_color",
+        "min_level": 2,
+        "name": "Warna Nama Mint",
+        "name_en": "Mint Name Color",
+        "price": 650,
+        "rarity": "rare",
+        "style": {
+          "c1": "#3DFFC0",
+          "mode": "solid"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "name_pearl",
+        "kind": "name_color",
+        "min_level": 1,
+        "name": "Warna Nama Mutiara",
+        "name_en": "Pearl Name Color",
+        "price": 260,
+        "rarity": "common",
+        "style": {
+          "c1": "#EDE7FF",
+          "mode": "solid"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "name_aurora",
+        "kind": "name_color",
+        "min_level": 1,
+        "name": "Warna Nama Aurora",
+        "name_en": "Aurora Name Color",
+        "price": 410,
+        "rarity": "common",
+        "style": {
+          "c1": "#2BFF1A",
+          "c2": "#C06BFF",
+          "mode": "gradient"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "name_dusk",
+        "kind": "name_color",
+        "min_level": 1,
+        "name": "Warna Nama Senjakala",
+        "name_en": "Dusk Name Color",
+        "price": 160,
+        "rarity": "common",
+        "style": {
+          "c1": "#FF8A3D",
+          "c2": "#C06BFF",
+          "mode": "gradient"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "name_tide",
+        "kind": "name_color",
+        "min_level": 1,
+        "name": "Warna Nama Pasang",
+        "name_en": "Tide Name Color",
+        "price": 300,
+        "rarity": "common",
+        "style": {
+          "c1": "#2BD4FF",
+          "c2": "#3DFFC0",
+          "mode": "gradient"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "name_ember",
+        "kind": "name_color",
+        "min_level": 5,
+        "name": "Warna Nama Bara",
+        "name_en": "Ember Name Color",
+        "price": 7300,
+        "rarity": "epic",
+        "style": {
+          "c1": "#FF2E4D",
+          "c2": "#F5C542",
+          "mode": "gradient"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "name_frost",
+        "kind": "name_color",
+        "min_level": 3,
+        "name": "Warna Nama Embun Beku",
+        "name_en": "Frost Name Color",
+        "price": 950,
+        "rarity": "rare",
+        "style": {
+          "c1": "#9FE8FF",
+          "c2": "#7A8CFF",
+          "mode": "gradient"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "name_prism",
+        "kind": "name_color",
+        "min_level": 1,
+        "name": "Warna Nama Prisma",
+        "name_en": "Prism Name Color",
+        "price": 340,
+        "rarity": "common",
+        "style": {
+          "c1": "#2BFF1A",
+          "c2": "#FF4D8D",
+          "mode": "animated"
+        }
+      },
+      {
+        "desc": "Kosmetik Mitos. Orisinal NorthGames.",
+        "desc_en": "Mythic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "name_nebula",
+        "kind": "name_color",
+        "min_level": 44,
+        "name": "Warna Nama Nebula",
+        "name_en": "Nebula Name Color",
+        "price": 148000,
+        "rarity": "mythic",
+        "style": {
+          "c1": "#C06BFF",
+          "c2": "#2BD4FF",
+          "mode": "animated"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "bg_constellation",
+        "kind": "profile_bg",
+        "min_level": 5,
+        "name": "Latar Rasi Bintang",
+        "name_en": "Constellation Background",
+        "price": 2800,
+        "rarity": "epic",
+        "style": {
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "pattern": "constellation"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "bg_nebula",
+        "kind": "profile_bg",
+        "min_level": 6,
+        "name": "Latar Nebula",
+        "name_en": "Nebula Background",
+        "price": 4900,
+        "rarity": "epic",
+        "style": {
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "pattern": "nebula"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "bg_topo",
+        "kind": "profile_bg",
+        "min_level": 1,
+        "name": "Latar Kontur",
+        "name_en": "Topography Background",
+        "price": 420,
+        "rarity": "common",
+        "style": {
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "pattern": "topo"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "bg_hexgrid",
+        "kind": "profile_bg",
+        "min_level": 1,
+        "name": "Latar Kisi Heksa",
+        "name_en": "Hex Grid Background",
+        "price": 160,
+        "rarity": "common",
+        "style": {
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "pattern": "hexgrid"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "bg_synthwave",
+        "kind": "profile_bg",
+        "min_level": 1,
+        "name": "Latar Synthwave",
+        "name_en": "Synthwave Background",
+        "price": 310,
+        "rarity": "common",
+        "style": {
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "pattern": "synthwave"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "bg_circuit",
+        "kind": "profile_bg",
+        "min_level": 1,
+        "name": "Latar Papan Sirkuit",
+        "name_en": "Circuit Board Background",
+        "price": 460,
+        "rarity": "common",
+        "style": {
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "pattern": "circuit"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "bg_bokeh",
+        "kind": "profile_bg",
+        "min_level": 1,
+        "name": "Latar Bokeh",
+        "name_en": "Bokeh Background",
+        "price": 200,
+        "rarity": "common",
+        "style": {
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "pattern": "bokeh"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "bg_rain",
+        "kind": "profile_bg",
+        "min_level": 1,
+        "name": "Latar Hujan Kode",
+        "name_en": "Code Rain Background",
+        "price": 350,
+        "rarity": "common",
+        "style": {
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "pattern": "rain"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "bg_dunes",
+        "kind": "profile_bg",
+        "min_level": 1,
+        "name": "Latar Bukit Pasir",
+        "name_en": "Dunes Background",
+        "price": 100,
+        "rarity": "common",
+        "style": {
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "pattern": "dunes"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "bg_batik",
+        "kind": "profile_bg",
+        "min_level": 14,
+        "name": "Latar Kawung",
+        "name_en": "Kawung Background",
+        "price": 4500,
+        "rarity": "epic",
+        "style": {
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "pattern": "batik"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "bg_ocean",
+        "kind": "profile_bg",
+        "min_level": 1,
+        "name": "Latar Dasar Laut",
+        "name_en": "Deep Sea Background",
+        "price": 1600,
+        "rarity": "rare",
+        "style": {
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "pattern": "ocean"
+        }
+      },
+      {
+        "desc": "Kosmetik Legendaris. Orisinal NorthGames.",
+        "desc_en": "Legendary cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "bg_aurora",
+        "kind": "profile_bg",
+        "min_level": 26,
+        "name": "Latar Langit Aurora",
+        "name_en": "Aurora Sky Background",
+        "price": 12000,
+        "rarity": "legendary",
+        "style": {
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "pattern": "aurora"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "bg_blueprint",
+        "kind": "profile_bg",
+        "min_level": 6,
+        "name": "Latar Cetak Biru",
+        "name_en": "Blueprint Background",
+        "price": 5000,
+        "rarity": "epic",
+        "style": {
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "pattern": "blueprint"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "bg_prism",
+        "kind": "profile_bg",
+        "min_level": 7,
+        "name": "Latar Prisma",
+        "name_en": "Prism Background",
+        "price": 7100,
+        "rarity": "epic",
+        "style": {
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "pattern": "prism"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "bg_void",
+        "kind": "profile_bg",
+        "min_level": 5,
+        "name": "Latar Kehampaan",
+        "name_en": "The Void Background",
+        "price": 850,
+        "rarity": "rare",
+        "style": {
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "pattern": "void"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "card_edge_glow",
+        "kind": "card_effect",
+        "min_level": 1,
+        "name": "Efek Kartu Tepi Berpendar",
+        "name_en": "Edge Glow Card Effect",
+        "price": 300,
+        "rarity": "common",
+        "style": {
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "effect": "edge_glow"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "card_scanline",
+        "kind": "card_effect",
+        "min_level": 1,
+        "name": "Efek Kartu Garis Pindai",
+        "name_en": "Scanlines Card Effect",
+        "price": 450,
+        "rarity": "common",
+        "style": {
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "effect": "scanline"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "card_holo",
+        "kind": "card_effect",
+        "min_level": 1,
+        "name": "Efek Kartu Hologram",
+        "name_en": "Hologram Card Effect",
+        "price": 190,
+        "rarity": "common",
+        "style": {
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "effect": "holo"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "card_sparkle_edge",
+        "kind": "card_effect",
+        "min_level": 8,
+        "name": "Efek Kartu Tepi Berkilau",
+        "name_en": "Sparkle Edge Card Effect",
+        "price": 5800,
+        "rarity": "epic",
+        "style": {
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "effect": "sparkle_edge"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "card_neon_pulse",
+        "kind": "card_effect",
+        "min_level": 5,
+        "name": "Efek Kartu Denyut Neon",
+        "name_en": "Neon Pulse Card Effect",
+        "price": 1950,
+        "rarity": "rare",
+        "style": {
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "effect": "neon_pulse"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "card_glass_shine",
+        "kind": "card_effect",
+        "min_level": 1,
+        "name": "Efek Kartu Kilap Kaca",
+        "name_en": "Glass Shine Card Effect",
+        "price": 230,
+        "rarity": "common",
+        "style": {
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "effect": "glass_shine"
+        }
+      },
+      {
+        "desc": "Kosmetik Mitos. Orisinal NorthGames.",
+        "desc_en": "Mythic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "card_frost",
+        "kind": "card_effect",
+        "min_level": 36,
+        "name": "Efek Kartu Bunga Es",
+        "name_en": "Frost Card Effect",
+        "price": 118000,
+        "rarity": "mythic",
+        "style": {
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "effect": "frost"
+        }
+      },
+      {
+        "desc": "Kosmetik Legendaris. Orisinal NorthGames.",
+        "desc_en": "Legendary cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "card_ember",
+        "kind": "card_effect",
+        "min_level": 22,
+        "name": "Efek Kartu Percikan Bara",
+        "name_en": "Embers Card Effect",
+        "price": 11000,
+        "rarity": "legendary",
+        "style": {
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "effect": "ember"
+        }
+      },
+      {
+        "desc": "Kosmetik Dewa. Orisinal NorthGames.",
+        "desc_en": "Divine cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "card_aurora_edge",
+        "kind": "card_effect",
+        "min_level": 58,
+        "name": "Efek Kartu Tepi Aurora",
+        "name_en": "Aurora Edge Card Effect",
+        "price": 550000,
+        "rarity": "divine",
+        "style": {
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "effect": "aurora_edge"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "card_prism",
+        "kind": "card_effect",
+        "min_level": 5,
+        "name": "Efek Kartu Pembiasan",
+        "name_en": "Refraction Card Effect",
+        "price": 1700,
+        "rarity": "rare",
+        "style": {
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "effect": "prism"
+        }
+      },
+      {
+        "desc": "Kosmetik Dewa. Orisinal NorthGames.",
+        "desc_en": "Divine cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "sticker_cat",
+        "kind": "sticker",
+        "min_level": 50,
+        "name": "Stiker Kucing",
+        "name_en": "Cat Sticker",
+        "price": 320000,
+        "rarity": "divine",
+        "style": {
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "glyph": "cat"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "sticker_ufo",
+        "kind": "sticker",
+        "min_level": 2,
+        "name": "Stiker UFO",
+        "name_en": "UFO Sticker",
+        "price": 1300,
+        "rarity": "rare",
+        "style": {
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "glyph": "ufo"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "sticker_pad",
+        "kind": "sticker",
+        "min_level": 3,
+        "name": "Stiker Stik Game",
+        "name_en": "Gamepad Sticker",
+        "price": 1850,
+        "rarity": "rare",
+        "style": {
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "glyph": "pad"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "sticker_cactus",
+        "kind": "sticker",
+        "min_level": 1,
+        "name": "Stiker Kaktus",
+        "name_en": "Cactus Sticker",
+        "price": 200,
+        "rarity": "common",
+        "style": {
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "glyph": "cactus"
+        }
+      },
+      {
+        "desc": "Kosmetik Legendaris. Orisinal NorthGames.",
+        "desc_en": "Legendary cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "sticker_ghost",
+        "kind": "sticker",
+        "min_level": 19,
+        "name": "Stiker Hantu",
+        "name_en": "Ghost Sticker",
+        "price": 22500,
+        "rarity": "legendary",
+        "style": {
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "glyph": "ghost"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "sticker_rocket",
+        "kind": "sticker",
+        "min_level": 10,
+        "name": "Stiker Roket",
+        "name_en": "Rocket Sticker",
+        "price": 8000,
+        "rarity": "epic",
+        "style": {
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "glyph": "rocket"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "sticker_mushroom",
+        "kind": "sticker",
+        "min_level": 1,
+        "name": "Stiker Jamur",
+        "name_en": "Mushroom Sticker",
+        "price": 240,
+        "rarity": "common",
+        "style": {
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "glyph": "mushroom"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "sticker_crystal",
+        "kind": "sticker",
+        "min_level": 1,
+        "name": "Stiker Kristal",
+        "name_en": "Crystal Sticker",
+        "price": 390,
+        "rarity": "common",
+        "style": {
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "glyph": "crystal"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "sticker_dino",
+        "kind": "sticker",
+        "min_level": 1,
+        "name": "Stiker Dino",
+        "name_en": "Dino Sticker",
+        "price": 130,
+        "rarity": "common",
+        "style": {
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "glyph": "dino"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "sticker_satay",
+        "kind": "sticker",
+        "min_level": 1,
+        "name": "Stiker Sate",
+        "name_en": "Satay Sticker",
+        "price": 280,
+        "rarity": "common",
+        "style": {
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "glyph": "satay"
+        }
+      },
+      {
+        "desc": "Kosmetik Epik. Orisinal NorthGames.",
+        "desc_en": "Epic cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "sticker_coffee",
+        "kind": "sticker",
+        "min_level": 15,
+        "name": "Stiker Kopi",
+        "name_en": "Coffee Sticker",
+        "price": 7000,
+        "rarity": "epic",
+        "style": {
+          "c1": "#2BFF1A",
+          "c2": "#7B1E8F",
+          "glyph": "coffee"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "sticker_potion",
+        "kind": "sticker",
+        "min_level": 1,
+        "name": "Stiker Ramuan",
+        "name_en": "Potion Sticker",
+        "price": 170,
+        "rarity": "common",
+        "style": {
+          "c1": "#C06BFF",
+          "c2": "#2A0A3A",
+          "glyph": "potion"
+        }
+      },
+      {
+        "desc": "Kosmetik Umum. Orisinal NorthGames.",
+        "desc_en": "Common cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "sticker_egg",
+        "kind": "sticker",
+        "min_level": 1,
+        "name": "Stiker Telur Naga",
+        "name_en": "Dragon Egg Sticker",
+        "price": 320,
+        "rarity": "common",
+        "style": {
+          "c1": "#2BD4FF",
+          "c2": "#0A2A3A",
+          "glyph": "egg"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "sticker_satellite",
+        "kind": "sticker",
+        "min_level": 4,
+        "name": "Stiker Satelit",
+        "name_en": "Satellite Sticker",
+        "price": 1900,
+        "rarity": "rare",
+        "style": {
+          "c1": "#FF8A3D",
+          "c2": "#5A1035",
+          "glyph": "satellite"
+        }
+      },
+      {
+        "desc": "Kosmetik Langka. Orisinal NorthGames.",
+        "desc_en": "Rare cosmetic. A NorthGames original.",
+        "enabled": true,
+        "gift_allowed": true,
+        "id": "sticker_octopus",
+        "kind": "sticker",
+        "min_level": 5,
+        "name": "Stiker Gurita",
+        "name_en": "Octopus Sticker",
+        "price": 1000,
+        "rarity": "rare",
+        "style": {
+          "c1": "#F5C542",
+          "c2": "#3A2A05",
+          "glyph": "octopus"
+        }
+      }
+    ],
+    "rev": 1,
+    "unit": "koin"
+  },
+  "sig": "MiS9-cTw61Ru-EXk8CNImxfnFidFPVWEsSRR3qv3WtC8U_r2SVABxhui4xSS1f94FSbWIBPCzkP83DMi01XYAg"
+}
