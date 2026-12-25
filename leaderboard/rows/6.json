@@ -4,7 +4,7 @@
     {
       "id": "6ec1fd03ee2e54b55d68d97b519e5b6e",
       "username": "linexxazh",
-      "coins": 1730,
+      "coins": 1500,
       "games": 0,
       "level": 1,
       "xp": 0,
@@ -12,7 +12,7 @@
       "week_coins": 50,
       "week_xp": 0,
       "week": "2026-W52",
-      "updated": 1798210248,
+      "updated": 1798210323,
       "avatar_color": "#2BFF1A",
       "display_name": "",
       "avatar": {
@@ -25,11 +25,11 @@
         "ach:2026-S4": 0,
         "ach:2026-W52": 0,
         "ach:all": 0,
-        "cos:2026-12": 1,
-        "cos:2026-12-25": 1,
-        "cos:2026-S4": 1,
-        "cos:2026-W52": 1,
-        "cos:all": 1,
+        "cos:2026-12": 2,
+        "cos:2026-12-25": 2,
+        "cos:2026-S4": 2,
+        "cos:2026-W52": 2,
+        "cos:all": 2,
         "earned:2026-12": 50,
         "earned:2026-12-25": 50,
         "earned:2026-S4": 50,
@@ -44,7 +44,7 @@
         "steam_level": 0,
         "streak": 1,
         "tier": 0,
-        "value": 320
+        "value": 550
       }
     }
   ]
