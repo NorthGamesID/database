@@ -15,16 +15,28 @@
       "created": 1798199851,
       "expires": 1798243051,
       "device": "windows x86_64"
+    },
+    {
+      "hash": "5954a712558dea04b38b2d08d686962259ec50e909ed3fd4b0fe56eda444236c",
+      "kind": "remember",
+      "created": 1798199854,
+      "expires": 1800791854,
+      "device": "windows x86_64"
     }
   ],
   "ledger_key": "i3o9JpaSIB-NV9RuRgM6Jpko7eSqu2WuMYMHivkWfnQ",
-  "last_login": 1798199851,
+  "last_login": 1798199854,
   "last_daily": "",
   "streak": 0,
   "last_seen_admin_seq": 0,
   "logins": [
     {
       "ts": 1798199851,
+      "ok": true,
+      "device": "windows x86_64"
+    },
+    {
+      "ts": 1798199854,
       "ok": true,
       "device": "windows x86_64"
     }
