@@ -30,11 +30,12 @@
     "achievements": "everyone",
     "invisible": false
   },
-  "updated": 1798199838,
+  "updated": 1798199933,
   "display_name": "",
   "display_name_at": 0,
   "avatar": {
-    "kind": "initials"
+    "kind": "photo",
+    "hash": "a6acf49073142936"
   },
   "status": "",
   "color": "",
