@@ -1,0 +1,53 @@
+{
+  "schema": 2,
+  "id": "6ec1fd03ee2e54b55d68d97b519e5b6e",
+  "username": "linexxazh",
+  "created": 1798199838,
+  "bio": "",
+  "avatar_color": "#2BFF1A",
+  "xp": 0,
+  "level": 1,
+  "game_count": 0,
+  "total_minutes": 0,
+  "featured": [],
+  "badges": [],
+  "frame": null,
+  "banner": null,
+  "steam": null,
+  "now_playing": null,
+  "privacy": {
+    "profile": "everyone",
+    "library": "friends",
+    "playtime": "friends",
+    "now_playing": "friends",
+    "friends_list": "friends",
+    "allow_friend_requests": true,
+    "show_in_leaderboard": true,
+    "status": "everyone",
+    "links": "everyone",
+    "showcase": "everyone",
+    "badges": "everyone",
+    "achievements": "everyone",
+    "invisible": false
+  },
+  "updated": 1798199838,
+  "display_name": "",
+  "display_name_at": 0,
+  "avatar": {
+    "kind": "initials"
+  },
+  "status": "",
+  "color": "",
+  "links": [],
+  "showcase_games": [],
+  "showcase_badges": [],
+  "sections": [],
+  "cosmetics": {
+    "avatar_effect": null,
+    "title": null,
+    "name_color": null,
+    "profile_bg": null,
+    "card_effect": null,
+    "stickers": []
+  }
+}
