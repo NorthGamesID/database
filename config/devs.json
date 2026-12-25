@@ -1,9 +1,15 @@
 {
   "kind": "dev-list",
   "key_id": "702754b14d744a8d",
-  "issued": 1798209587,
+  "issued": 1798210423,
   "payload": {
-    "rev": 1
+    "devs": [
+      {
+        "id": "6ec1fd03ee2e54b55d68d97b519e5b6e",
+        "username": "linexxazh"
+      }
+    ],
+    "rev": 2
   },
-  "sig": "6oiGsbzOlXfFIStnQTJTJlaekhMMgvPUMJHBOVFZvmDt4Gr38-d_OtZQ0bTxkL_gjcCuLfjkATzKr10RDWlYAA"
+  "sig": "84gAZWroZFWetGfmCCs_5ytz5jqY7eoKdZUo7I8mVcMZWCNeqB_jkQtxgv-rBM-OzeM0ZpSW9wYWhDAKcvn9AA"
 }
