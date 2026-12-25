@@ -2,6 +2,16 @@
   "schema": 1,
   "items": [
     {
+      "id": "586859c4fa27eeac1114ae378bc19864",
+      "ts": 1798210819,
+      "kind": "system",
+      "title": "Pengajuan admin ditolak",
+      "body": "Ditolak owner.",
+      "from": null,
+      "data": null,
+      "read": false
+    },
+    {
       "id": "32aa436eec1e1723955bd27d46afa38a",
       "ts": 1798210815,
       "kind": "system",
