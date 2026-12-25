@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "6ec1fd03ee2e54b55d68d97b519e5b6e",
+  "email": "zenvvlix@gmail.com",
+  "email_hash": "06669824b128f380d7a5cd959a0c849d29b3b4023e971fbce370ac7511430dd8",
+  "pw_hash": "$argon2id$v=19$m=65536,t=3,p=1$09aoIDmkZvlbmvVhL-5YNA$QuM9cRIEOtRz-AO6p_gku7lAP1qXlBZgm8iziGiLUZk",
+  "created": 1798199838,
+  "pw_changed": 1798199838,
+  "failed": [],
+  "locked_until": 0,
+  "sessions": [],
+  "ledger_key": "i3o9JpaSIB-NV9RuRgM6Jpko7eSqu2WuMYMHivkWfnQ",
+  "last_login": 0,
+  "last_daily": "",
+  "streak": 0,
+  "last_seen_admin_seq": 0,
+  "logins": []
+}
