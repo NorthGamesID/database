@@ -1,6 +1,13 @@
 {
   "schema": 1,
-  "items": [],
+  "items": [
+    {
+      "item": "fx_orbit",
+      "acquired": 1798210214,
+      "from": null,
+      "paid": 320
+    }
+  ],
   "equipped": {
     "frame": null,
     "badge": null,
