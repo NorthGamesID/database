@@ -1,9 +1,24 @@
 {
   "kind": "app-config",
   "key_id": "702754b14d744a8d",
-  "issued": 1798209584,
+  "issued": 1798210884,
   "payload": {
-    "rev": 1
+    "announcements": [
+      {
+        "body": "Welcome to NorthGames",
+        "id": "bc-4",
+        "level": "info",
+        "title": "Hello",
+        "ts": 1798210882
+      }
+    ],
+    "maintenance": {
+      "enabled": false,
+      "message": "",
+      "since": 0
+    },
+    "min_version": "",
+    "rev": 2
   },
-  "sig": "kb_pPLpjtZuTux91SoHghnfVDeKicJXAJq1zVfybvIfGhnqaO_j2weowEUx8i2MiWpXRBusrhCr8yXs7to_mAg"
+  "sig": "G-m8LT6qe2rgb7jakLMsu5Mdu5nvhAz_bZcsEkhy4W1h0L8mS91vItl_8HR7CifVAZBDu2liIb3qdac5Md7QCA"
 }
