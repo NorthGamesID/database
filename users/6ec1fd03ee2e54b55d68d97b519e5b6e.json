@@ -30,7 +30,7 @@
     "achievements": "everyone",
     "invisible": false
   },
-  "updated": 1798199933,
+  "updated": 1798199945,
   "display_name": "",
   "display_name_at": 0,
   "avatar": {
@@ -42,7 +42,14 @@
   "links": [],
   "showcase_games": [],
   "showcase_badges": [],
-  "sections": [],
+  "sections": [
+    "about",
+    "showcase",
+    "badges",
+    "achievements",
+    "stats",
+    "friends"
+  ],
   "cosmetics": {
     "avatar_effect": null,
     "title": null,
