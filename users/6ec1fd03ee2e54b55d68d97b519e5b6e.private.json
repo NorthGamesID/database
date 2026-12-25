@@ -10,13 +10,6 @@
   "locked_until": 0,
   "sessions": [
     {
-      "hash": "8a8bc05badf3222d6d35f3cf15a093fb45223dc2c36beb70ae1705deb8dde8eb",
-      "kind": "interactive",
-      "created": 1798199851,
-      "expires": 1798243051,
-      "device": "windows x86_64"
-    },
-    {
       "hash": "5954a712558dea04b38b2d08d686962259ec50e909ed3fd4b0fe56eda444236c",
       "kind": "remember",
       "created": 1798199854,
