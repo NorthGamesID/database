@@ -6,7 +6,9 @@
   "pw_hash": "$argon2id$v=19$m=65536,t=3,p=1$09aoIDmkZvlbmvVhL-5YNA$QuM9cRIEOtRz-AO6p_gku7lAP1qXlBZgm8iziGiLUZk",
   "created": 1798199838,
   "pw_changed": 1798199838,
-  "failed": [],
+  "failed": [
+    1798282023
+  ],
   "locked_until": 0,
   "sessions": [],
   "ledger_key": "i3o9JpaSIB-NV9RuRgM6Jpko7eSqu2WuMYMHivkWfnQ",
@@ -23,6 +25,11 @@
     {
       "ts": 1798199854,
       "ok": true,
+      "device": "windows x86_64"
+    },
+    {
+      "ts": 1798282023,
+      "ok": false,
       "device": "windows x86_64"
     }
   ]
