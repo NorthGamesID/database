@@ -9,7 +9,7 @@
     }
   ],
   "equipped": {
-    "frame": null,
+    "frame": "frame_neon",
     "badge": null,
     "banner": null,
     "theme": null,
