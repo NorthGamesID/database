@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "97482d2152199f5011b5a55709906ade",
+  "email": "idzzz.stars@gmail.com",
+  "email_hash": "79e9a07a6b430b8a586ad9c740c3c9c19f69c6b00611410a1f7830dec5744413",
+  "pw_hash": "$argon2id$v=19$m=65536,t=3,p=1$9EvCEy17lrH1sZjnMk4gqw$QVm_MGqw9LW6y4FhXsL2Bz5DAonnjrZRdsDCyHDyNmo",
+  "created": 1798261713,
+  "pw_changed": 1798261713,
+  "failed": [],
+  "locked_until": 0,
+  "sessions": [
+    {
+      "hash": "76f0996039207f44b22f3a5b328d35a6a3e3673f701429ae306329cc4d67e6f4",
+      "kind": "remember",
+      "created": 1798261713,
+      "expires": 1800853713,
+      "device": "windows x86_64"
+    }
+  ],
+  "ledger_key": "QPBoPTx3Qh1JqORGUuJNMSz06R-c3qVPmKJxXlRla60",
+  "last_login": 1798261713,
+  "last_daily": "",
+  "streak": 0,
+  "last_seen_admin_seq": 0,
+  "logins": [
+    {
+      "ts": 1798261713,
+      "ok": true,
+      "device": "windows x86_64"
+    }
+  ]
+}
