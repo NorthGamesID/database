@@ -1,0 +1,15 @@
+{
+  "schema": 0,
+  "items": [
+    {
+      "id": "welcome-97482d215219",
+      "ts": 1798261720,
+      "kind": "system",
+      "title": "Selamat datang di NorthGames!",
+      "body": "Kamu mendapat 2.000 koin sebagai bonus pendaftaran.",
+      "from": null,
+      "data": null,
+      "read": false
+    }
+  ]
+}
