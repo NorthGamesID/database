@@ -35,7 +35,7 @@
     "achievements": "everyone",
     "invisible": false
   },
-  "updated": 1798261030,
+  "updated": 1798261037,
   "display_name": "",
   "display_name_at": 0,
   "avatar": {
@@ -61,7 +61,7 @@
     "title": null,
     "name_color": null,
     "profile_bg": null,
-    "card_effect": null,
+    "card_effect": "card_glass_shine",
     "stickers": []
   }
 }
