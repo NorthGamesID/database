@@ -4,7 +4,7 @@
     {
       "id": "97482d2152199f5011b5a55709906ade",
       "username": "idzstars",
-      "coins": 2025,
+      "coins": 1725,
       "games": 0,
       "level": 1,
       "xp": 0,
@@ -12,7 +12,7 @@
       "week_coins": 25,
       "week_xp": 0,
       "week": "2026-W52",
-      "updated": 1798285908,
+      "updated": 1798285913,
       "avatar_color": "#FF8A3D",
       "display_name": "",
       "avatar": {
@@ -24,11 +24,11 @@
         "ach:2026-S4": 0,
         "ach:2026-W52": 0,
         "ach:all": 0,
-        "cos:2026-12": 0,
-        "cos:2026-12-26": 0,
-        "cos:2026-S4": 0,
-        "cos:2026-W52": 0,
-        "cos:all": 0,
+        "cos:2026-12": 1,
+        "cos:2026-12-26": 1,
+        "cos:2026-S4": 1,
+        "cos:2026-W52": 1,
+        "cos:all": 1,
         "earned:2026-12": 25,
         "earned:2026-12-26": 25,
         "earned:2026-S4": 25,
@@ -43,7 +43,7 @@
         "steam_level": 0,
         "streak": 1,
         "tier": 0,
-        "value": 0
+        "value": 300
       }
     }
   ]
