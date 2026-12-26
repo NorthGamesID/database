@@ -2,6 +2,16 @@
   "schema": 1,
   "items": [
     {
+      "id": "0fefc089f2035a38ce75593ac5be9d38",
+      "ts": 1798261758,
+      "kind": "friend_request",
+      "title": "Permintaan pertemanan",
+      "body": "idzstars ingin berteman denganmu.",
+      "from": "97482d2152199f5011b5a55709906ade",
+      "data": null,
+      "read": false
+    },
+    {
       "id": "586859c4fa27eeac1114ae378bc19864",
       "ts": 1798210819,
       "kind": "system",
