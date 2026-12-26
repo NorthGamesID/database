@@ -15,7 +15,7 @@
     }
   ],
   "equipped": {
-    "frame": "frame_neon",
+    "frame": null,
     "badge": null,
     "banner": null,
     "theme": null,
