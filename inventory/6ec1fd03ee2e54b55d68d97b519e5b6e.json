@@ -29,7 +29,7 @@
     "title": null,
     "name_color": null,
     "profile_bg": null,
-    "card_effect": null,
+    "card_effect": "card_glass_shine",
     "stickers": []
   }
 }
