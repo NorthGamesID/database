@@ -1,0 +1,23 @@
+{
+  "schema": 0,
+  "items": [
+    {
+      "item": "frame_neon",
+      "acquired": 1798285910,
+      "from": null,
+      "paid": 300
+    }
+  ],
+  "equipped": {
+    "frame": null,
+    "badge": null,
+    "banner": null,
+    "theme": null,
+    "avatar_effect": null,
+    "title": null,
+    "name_color": null,
+    "profile_bg": null,
+    "card_effect": null,
+    "stickers": []
+  }
+}
