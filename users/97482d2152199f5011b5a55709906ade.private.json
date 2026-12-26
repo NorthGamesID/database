@@ -8,15 +8,28 @@
   "pw_changed": 1798261713,
   "failed": [],
   "locked_until": 0,
-  "sessions": [],
+  "sessions": [
+    {
+      "hash": "15c10b720afc8278ed7f562e56d62dc5109dab12d59cc27c93d57bd47085988f",
+      "kind": "remember",
+      "created": 1798282147,
+      "expires": 1800874147,
+      "device": "windows x86_64"
+    }
+  ],
   "ledger_key": "QPBoPTx3Qh1JqORGUuJNMSz06R-c3qVPmKJxXlRla60",
-  "last_login": 1798261713,
+  "last_login": 1798282147,
   "last_daily": "",
   "streak": 0,
   "last_seen_admin_seq": 0,
   "logins": [
     {
       "ts": 1798261713,
+      "ok": true,
+      "device": "windows x86_64"
+    },
+    {
+      "ts": 1798282147,
       "ok": true,
       "device": "windows x86_64"
     }
