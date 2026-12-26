@@ -1,0 +1,24 @@
+{
+  "kind": "community",
+  "key_id": "acd5cc8a756beaa8",
+  "issued": 1798300781,
+  "payload": {
+    "chat_rooms": [
+      4,
+      5,
+      6
+    ],
+    "demo_topup": true,
+    "directory_issue": 1,
+    "mailbox_issue": 2,
+    "repo": "NorthGamesID/community",
+    "reports_issue": 3,
+    "slow_mode_secs": 3,
+    "stun": [
+      "stun:stun.l.google.com:19302",
+      "stun:stun1.l.google.com:19302"
+    ],
+    "word_filter": []
+  },
+  "sig": "HKc1L93Z2md0es1em-IF5V-SsjGwkZU2EwhVnXTYwcM-LhP44PPiGN7IwDWF2xvDzQnd6Qw38_ieXMUB2P_FDQ"
+}
