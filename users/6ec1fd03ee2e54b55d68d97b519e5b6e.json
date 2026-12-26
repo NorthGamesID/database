@@ -35,7 +35,7 @@
     "achievements": "everyone",
     "invisible": false
   },
-  "updated": 1798261209,
+  "updated": 1798261284,
   "display_name": "",
   "display_name_at": 0,
   "avatar": {
@@ -43,7 +43,7 @@
     "hash": "a6acf49073142936"
   },
   "status": "",
-  "color": "",
+  "color": "#0066FF",
   "links": [],
   "showcase_games": [],
   "showcase_badges": [],
