@@ -2,7 +2,12 @@
   "schema": 0,
   "friends": [],
   "incoming": [],
-  "outgoing": [],
+  "outgoing": [
+    {
+      "id": "6ec1fd03ee2e54b55d68d97b519e5b6e",
+      "ts": 1798261755
+    }
+  ],
   "following": [
     "6ec1fd03ee2e54b55d68d97b519e5b6e"
   ],
