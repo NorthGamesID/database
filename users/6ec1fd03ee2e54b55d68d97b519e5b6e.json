@@ -35,7 +35,7 @@
     "achievements": "everyone",
     "invisible": false
   },
-  "updated": 1798208580,
+  "updated": 1798261030,
   "display_name": "",
   "display_name_at": 0,
   "avatar": {
@@ -57,7 +57,7 @@
   ],
   "banner_img": "d69a4aa9e02540e3",
   "cosmetics": {
-    "avatar_effect": null,
+    "avatar_effect": "fx_sparkles",
     "title": null,
     "name_color": null,
     "profile_bg": null,
