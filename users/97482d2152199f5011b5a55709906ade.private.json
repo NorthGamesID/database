@@ -8,15 +8,7 @@
   "pw_changed": 1798261713,
   "failed": [],
   "locked_until": 0,
-  "sessions": [
-    {
-      "hash": "76f0996039207f44b22f3a5b328d35a6a3e3673f701429ae306329cc4d67e6f4",
-      "kind": "remember",
-      "created": 1798261713,
-      "expires": 1800853713,
-      "device": "windows x86_64"
-    }
-  ],
+  "sessions": [],
   "ledger_key": "QPBoPTx3Qh1JqORGUuJNMSz06R-c3qVPmKJxXlRla60",
   "last_login": 1798261713,
   "last_daily": "",
