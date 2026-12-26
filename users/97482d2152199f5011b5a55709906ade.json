@@ -11,7 +11,7 @@
   "total_minutes": 0,
   "featured": [],
   "badges": [],
-  "frame": null,
+  "frame": "frame_neon",
   "banner": null,
   "steam": null,
   "now_playing": null,
@@ -30,7 +30,7 @@
     "achievements": "everyone",
     "invisible": false
   },
-  "updated": 1798285920,
+  "updated": 1798285923,
   "display_name": "",
   "display_name_at": 0,
   "avatar": {
