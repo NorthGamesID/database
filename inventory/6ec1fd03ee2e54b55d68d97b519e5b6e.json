@@ -27,7 +27,7 @@
     }
   ],
   "equipped": {
-    "frame": null,
+    "frame": "frame_double_shimmer",
     "badge": null,
     "banner": null,
     "theme": null,
